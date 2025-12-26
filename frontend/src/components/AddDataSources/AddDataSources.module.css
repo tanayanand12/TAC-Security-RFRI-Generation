@@ -1,0 +1,136 @@
+/* Container */
+.container {
+  padding: 25px;
+  max-width: 1200px;
+  margin: auto;
+  font-family: "Inter", sans-serif;
+}
+
+.title {
+  font-size: 26px;
+  font-weight: 600;
+  margin-bottom: 4px;
+}
+
+.subtitle {
+  color: #6b7280;
+  margin-bottom: 25px;
+}
+
+/* Responsive Grid */
+.grid {
+  display: grid;
+  gap: 20px;
+  grid-template-columns: repeat(3, 1fr);
+}
+
+/* Tablets (medium screens) → 2 columns */
+@media (max-width: 1024px) {
+  .grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* Mobile (small screens) → 1 column */
+@media (max-width: 640px) {
+  .grid {
+    grid-template-columns: repeat(1, 1fr);
+  }
+}
+
+
+
+/* Card */
+.card {
+  border: 1px solid #e5e7eb;
+  border-radius: 12px;
+  padding: 20px;
+  background: white;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  transition: box-shadow 0.2s ease;
+}
+
+.card:hover {
+  box-shadow: 0 4px 12px rgba(0,0,0,0.06);
+}
+
+/* Icon Box */
+.iconBox {
+  background: #f3f4f6;
+  width: 42px;
+  height: 42px;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #374151;
+}
+
+/* Title + Category */
+.cardTitle {
+  font-size: 18px;
+  font-weight: 600;
+}
+
+.cardCategory {
+  font-size: 14px;
+  color: #6b7280;
+}
+
+/* Status Row */
+.statusRow {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  margin: 6px 0;
+}
+
+.statusConnected {
+  color: #10b981;
+}
+
+.statusConnectedText {
+  color: #059669;
+  font-size: 14px;
+}
+
+.statusPending {
+  color: #9ca3af;
+}
+
+.statusPendingText {
+  color: #6b7280;
+  font-size: 14px;
+}
+
+/* Feature Tags */
+.features {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.featureTag {
+  background: #f3f4f6;
+  padding: 5px 10px;
+  border-radius: 6px;
+  font-size: 13px;
+  color: #374151;
+}
+
+/* Disabled Connect Button */
+.disabledBtn {
+  margin-top: 10px;
+  padding: 8px 12px;
+  border-radius: 6px;
+  background: #d1d5db;
+  color: #4b5563;
+  border: none;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 14px;
+  cursor: not-allowed;
+}

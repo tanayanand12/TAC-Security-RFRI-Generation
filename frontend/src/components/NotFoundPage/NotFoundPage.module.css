@@ -1,0 +1,27 @@
+.container {
+  @apply min-h-screen flex items-center justify-center bg-gray-50 px-4;
+}
+
+.content {
+  @apply text-center max-w-md;
+}
+
+.errorCode {
+  @apply text-8xl font-bold text-blue-600 mb-4;
+}
+
+.title {
+  @apply text-2xl font-bold text-gray-900 mb-4;
+}
+
+.description {
+  @apply text-gray-600 mb-8 leading-relaxed;
+}
+
+.actions {
+  @apply flex flex-col sm:flex-row space-y-4 sm:space-y-0 sm:space-x-4 justify-center;
+}
+
+
+
+

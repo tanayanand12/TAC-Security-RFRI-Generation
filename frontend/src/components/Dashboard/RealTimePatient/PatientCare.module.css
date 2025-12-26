@@ -1,0 +1,205 @@
+/* PatientCareModule.module.css */
+
+.container {
+    @apply min-h-screen bg-gray-50 p-6;
+  }
+  
+  .header {
+    @apply bg-white rounded-lg shadow-sm border border-gray-200 p-6 mb-6;
+  }
+  
+  .title {
+    @apply text-3xl font-bold text-gray-900 mb-3;
+  }
+  
+  .subtitle {
+    @apply text-lg text-gray-600 leading-relaxed max-w-4xl;
+  }
+  
+  .mainGrid {
+    @apply grid grid-cols-1 lg:grid-cols-3 gap-6;
+  }
+  
+  .card {
+    @apply bg-white rounded-lg shadow-sm border border-gray-200 p-6;
+  }
+  
+  .cardHeader {
+    @apply flex items-center justify-between mb-4;
+  }
+  
+  .cardTitle {
+    @apply text-xl font-semibold text-gray-900 flex items-center;
+  }
+  
+  .cardIcon {
+    @apply mr-3 text-blue-600;
+  }
+  
+  .vitalsGrid {
+    @apply grid grid-cols-2 gap-4 mb-4;
+  }
+  
+  .vitalCard {
+    @apply border border-gray-200 rounded-lg p-3;
+  }
+  
+  .vitalLabel {
+    @apply text-sm text-gray-600 mb-1;
+  }
+  
+  .vitalValue {
+    @apply text-xl font-bold text-gray-900;
+  }
+  
+  .vitalUnit {
+    @apply text-sm text-gray-500;
+  }
+  
+  .vitalChart {
+    @apply h-12 bg-gray-100 rounded mt-2 flex items-center justify-center text-xs text-gray-500;
+  }
+  
+  .alertsList {
+    @apply space-y-2;
+  }
+  
+  .alertItem {
+    @apply p-3 rounded-lg border-l-4;
+  }
+  
+  .alertCritical {
+    @apply border-red-500 bg-red-50;
+  }
+  
+  .alertWarning {
+    @apply border-yellow-500 bg-yellow-50;
+  }
+  
+  .alertTitle {
+    @apply font-medium mb-1;
+  }
+  
+  .alertCriticalTitle {
+    @apply text-red-800;
+  }
+  
+  .alertWarningTitle {
+    @apply text-yellow-800;
+  }
+  
+  .alertMessage {
+    @apply text-sm;
+  }
+  
+  .alertCriticalMessage {
+    @apply text-red-700;
+  }
+  
+  .alertWarningMessage {
+    @apply text-yellow-700;
+  }
+  
+  .alertTime {
+    @apply text-xs text-gray-500 mt-1;
+  }
+  
+  .recommendationsList {
+    @apply space-y-4;
+  }
+  
+  .recommendationItem {
+    @apply border border-gray-200 rounded-lg p-4;
+  }
+  
+  .recommendationHeader {
+    @apply flex items-center justify-between mb-2;
+  }
+  
+  .recommendationTitle {
+    @apply font-medium text-gray-900;
+  }
+  
+  .confidenceScore {
+    @apply text-sm px-2 py-1 rounded;
+  }
+  
+  .confidenceHigh {
+    @apply bg-green-100 text-green-800;
+  }
+  
+  .confidenceMedium {
+    @apply bg-yellow-100 text-yellow-800;
+  }
+  
+  .recommendationContent {
+    @apply text-sm text-gray-700 mb-2;
+  }
+  
+  .recommendationMeta {
+    @apply text-xs text-gray-500;
+  }
+  
+  .patientInfo {
+    @apply bg-gray-50 rounded-lg p-4 mb-4;
+  }
+  
+  .patientName {
+    @apply text-lg font-medium text-gray-900;
+  }
+  
+  .patientDetails {
+    @apply text-sm text-gray-600 mt-1;
+  }
+  
+  .patientId {
+    @apply text-xs text-gray-500;
+  }
+  
+  .statusIndicator {
+    @apply flex items-center text-sm;
+  }
+  
+  .statusDot {
+    @apply w-2 h-2 rounded-full mr-2;
+  }
+  
+  .statusLive {
+    @apply bg-green-500;
+  }
+  
+  .statusOffline {
+    @apply bg-red-500;
+  }
+  
+  .biomarkersList {
+    @apply space-y-2 mt-4;
+  }
+  
+  .biomarkerItem {
+    @apply flex justify-between items-center p-2 bg-gray-50 rounded;
+  }
+  
+  .biomarkerName {
+    @apply text-sm text-gray-700;
+  }
+  
+  .biomarkerValue {
+    @apply text-sm font-medium text-gray-900;
+  }
+  
+  .actionButton {
+    @apply px-3 py-1 text-xs bg-blue-600 text-white rounded hover:bg-blue-700 transition-colors;
+  }
+  
+  .cohortInfo {
+    @apply bg-blue-50 rounded-lg p-3 mt-4;
+  }
+  
+  .cohortTitle {
+    @apply text-sm font-medium text-blue-900 mb-2;
+  }
+  
+  .cohortStats {
+    @apply text-sm text-blue-700;
+  }

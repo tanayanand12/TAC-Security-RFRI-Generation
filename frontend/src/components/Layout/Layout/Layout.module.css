@@ -1,0 +1,11 @@
+.container {
+  display: flex;
+  height: 100vh; /* Fixed height instead of min-height */
+}
+
+.content {
+  flex: 1;
+  background: #f9fafb;
+  overflow-y: auto;
+  height: 100vh;
+}

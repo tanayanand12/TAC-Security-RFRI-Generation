@@ -1,0 +1,201 @@
+/* PostMarketModule.module.css */
+
+.container {
+    @apply min-h-screen bg-gray-50 p-6;
+  }
+  
+  .header {
+    @apply bg-white rounded-lg shadow-sm border border-gray-200 p-6 mb-6;
+  }
+  
+  .title {
+    @apply text-3xl font-bold text-gray-900 mb-3;
+  }
+  
+  .subtitle {
+    @apply text-lg text-gray-600 leading-relaxed max-w-4xl;
+  }
+  
+  .mainGrid {
+    @apply grid grid-cols-1 lg:grid-cols-2 gap-6;
+  }
+  
+  .card {
+    @apply bg-white rounded-lg shadow-sm border border-gray-200 p-6;
+  }
+  
+  .cardHeader {
+    @apply flex items-center justify-between mb-4;
+  }
+  
+  .cardTitle {
+    @apply text-xl font-semibold text-gray-900 flex items-center;
+  }
+  
+  .cardIcon {
+    @apply mr-3 text-blue-600;
+  }
+  
+  .actionButton {
+    @apply px-4 py-2 bg-blue-600 text-white rounded-md hover:bg-blue-700 transition-colors text-sm;
+  }
+  
+  .learningGrid {
+    @apply grid grid-cols-1 md:grid-cols-2 gap-4;
+  }
+  
+  .moduleCard {
+    @apply border border-gray-200 rounded-lg p-4 hover:shadow-md transition-shadow;
+  }
+  
+  .moduleHeader {
+    @apply flex items-center justify-between mb-3;
+  }
+  
+  .moduleTitle {
+    @apply font-medium text-gray-900;
+  }
+  
+  .moduleProgress {
+    @apply text-sm text-blue-600;
+  }
+  
+  .moduleDescription {
+    @apply text-sm text-gray-600 mb-3;
+  }
+  
+  .progressBar {
+    @apply w-full bg-gray-200 rounded-full h-2;
+  }
+  
+  .progressFill {
+    @apply bg-blue-600 h-2 rounded-full transition-all duration-300;
+  }
+  
+  .chatContainer {
+    @apply h-96 border border-gray-200 rounded-lg flex flex-col;
+  }
+  
+  .chatHeader {
+    @apply p-4 border-b border-gray-200 bg-gray-50 rounded-t-lg;
+  }
+  
+  .chatStatus {
+    @apply flex items-center text-sm text-green-600;
+  }
+  
+  .statusDot {
+    @apply w-2 h-2 bg-green-500 rounded-full mr-2;
+  }
+  
+  .chatMessages {
+    @apply flex-1 p-4 overflow-y-auto space-y-3;
+  }
+  
+  .message {
+    @apply flex;
+  }
+  
+  .messageBot {
+    @apply justify-start;
+  }
+  
+  .messageUser {
+    @apply justify-end;
+  }
+  
+  .messageContent {
+    @apply max-w-xs px-3 py-2 rounded-lg text-sm;
+  }
+  
+  .messageContentBot {
+    @apply bg-gray-100 text-gray-900;
+  }
+  
+  .messageContentUser {
+    @apply bg-blue-600 text-white;
+  }
+  
+  .chatInput {
+    @apply p-4 border-t border-gray-200;
+  }
+  
+  .inputGroup {
+    @apply flex space-x-2;
+  }
+  
+  .textInput {
+    @apply flex-1 px-3 py-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-transparent;
+  }
+  
+  .sendButton {
+    @apply px-4 py-2 bg-blue-600 text-white rounded-md hover:bg-blue-700 transition-colors;
+  }
+  
+  .statsGrid {
+    @apply grid grid-cols-3 gap-4 mb-6;
+  }
+  
+  .statCard {
+    @apply bg-white rounded-lg p-4 border border-gray-200;
+  }
+  
+  .statValue {
+    @apply text-2xl font-bold text-gray-900;
+  }
+  
+  .statLabel {
+    @apply text-sm text-gray-600;
+  }
+  
+  .quickActions {
+    @apply grid grid-cols-2 gap-3 mt-4;
+  }
+  
+  .quickAction {
+    @apply p-3 border border-gray-200 rounded-lg text-center hover:bg-gray-50 transition-colors cursor-pointer;
+  }
+  
+  .quickActionIcon {
+    @apply mx-auto mb-2 text-gray-600;
+  }
+  
+  .quickActionText {
+    @apply text-sm text-gray-700;
+  }
+  
+  .supportTickets {
+    @apply space-y-3;
+  }
+  
+  .ticketItem {
+    @apply border border-gray-200 rounded-lg p-3;
+  }
+  
+  .ticketHeader {
+    @apply flex items-center justify-between mb-2;
+  }
+  
+  .ticketTitle {
+    @apply font-medium text-gray-900;
+  }
+  
+  .ticketPriority {
+    @apply px-2 py-1 rounded text-xs font-medium;
+  }
+  
+  .priorityHigh {
+    @apply bg-red-100 text-red-800;
+  }
+  
+  .priorityMedium {
+    @apply bg-yellow-100 text-yellow-800;
+  }
+  
+  .priorityLow {
+    @apply bg-green-100 text-green-800;
+  }
+  
+  .ticketDescription {
+    @apply text-sm text-gray-600;
+  }

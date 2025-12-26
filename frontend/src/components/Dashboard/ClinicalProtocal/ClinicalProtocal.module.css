@@ -1,0 +1,265 @@
+/* ProtocolDesignModule.module.css */
+
+.container {
+    @apply min-h-screen bg-gray-50 p-6;
+  }
+  
+  .header {
+    @apply bg-white rounded-lg shadow-sm border border-gray-200 p-6 mb-6;
+  }
+  
+  .title {
+    @apply text-3xl font-bold text-gray-900 mb-3;
+  }
+  
+  .subtitle {
+    @apply text-lg text-gray-600 leading-relaxed max-w-4xl;
+  }
+  
+  .benefitsGrid {
+    @apply grid grid-cols-1 md:grid-cols-3 gap-4 mt-4;
+  }
+  
+  .benefitCard {
+    @apply bg-blue-50 rounded-lg p-4 border border-blue-200;
+  }
+  
+  .benefitTitle {
+    @apply text-sm font-medium text-blue-900 mb-2;
+  }
+  
+  .benefitText {
+    @apply text-sm text-blue-700;
+  }
+  
+  .mainGrid {
+    @apply grid grid-cols-1 lg:grid-cols-2 gap-6;
+  }
+  
+  .card {
+    @apply bg-white rounded-lg shadow-sm border border-gray-200 p-6;
+  }
+  
+  .cardHeader {
+    @apply flex items-center justify-between mb-4;
+  }
+  
+  .cardTitle {
+    @apply text-xl font-semibold text-gray-900 flex items-center;
+  }
+  
+  .cardIcon {
+    @apply mr-3 text-blue-600;
+  }
+  
+  .form {
+    @apply space-y-6;
+  }
+  
+  .fieldGroup {
+    @apply space-y-2;
+  }
+  
+  .label {
+    @apply block text-sm font-medium text-gray-700;
+  }
+  
+  .input {
+    @apply w-full px-3 py-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-transparent;
+  }
+  
+  .textarea {
+    @apply w-full px-3 py-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-transparent resize-none;
+  }
+  
+  .select {
+    @apply w-full px-3 py-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-transparent;
+  }
+  
+  .checkbox {
+    @apply w-4 h-4 text-blue-600 border-gray-300 rounded focus:ring-blue-500;
+  }
+  
+  .checkboxLabel {
+    @apply text-sm text-gray-700 ml-2;
+  }
+  
+  .analyzeButton {
+    @apply w-full bg-blue-600 text-white py-3 px-4 rounded-md hover:bg-blue-700 focus:outline-none focus:ring-2 focus:ring-blue-500 focus:ring-offset-2 transition-colors font-medium;
+  }
+  
+  .loadingSpinner {
+    @apply animate-spin rounded-full h-5 w-5 border-b-2 border-white;
+  }
+  
+  .resultsContainer {
+    @apply space-y-6;
+  }
+  
+  .metricsGrid {
+    @apply grid grid-cols-3 gap-4 mb-6;
+  }
+  
+  .metricCard {
+    @apply bg-gray-50 rounded-lg p-4 text-center;
+  }
+  
+  .metricValue {
+    @apply text-2xl font-bold text-blue-600;
+  }
+  
+  .metricLabel {
+    @apply text-sm text-gray-600 mt-1;
+  }
+  
+  .recommendationsSection {
+    @apply bg-green-50 border border-green-200 rounded-lg p-4 mb-6;
+  }
+  
+  .recommendationsTitle {
+    @apply text-lg font-semibold text-green-900 mb-3;
+  }
+  
+  .recommendationsList {
+    @apply space-y-3;
+  }
+  
+  .recommendationItem {
+    @apply bg-white border border-green-200 rounded-lg p-3;
+  }
+  
+  .recommendationHeader {
+    @apply flex items-center justify-between mb-2;
+  }
+  
+  .recommendationType {
+    @apply font-medium text-green-900;
+  }
+  
+  .confidenceScore {
+    @apply text-sm px-2 py-1 rounded bg-green-100 text-green-800;
+  }
+  
+  .recommendationText {
+    @apply text-sm text-green-700;
+  }
+  
+  .similaritySection {
+    @apply bg-purple-50 border border-purple-200 rounded-lg p-4;
+  }
+  
+  .similarityTitle {
+    @apply text-lg font-semibold text-purple-900 mb-3;
+  }
+  
+  .similarityList {
+    @apply space-y-2;
+  }
+  
+  .similarityItem {
+    @apply bg-white border border-purple-200 rounded-lg p-3 flex items-center justify-between;
+  }
+  
+  .similarityInfo {
+    @apply flex-1;
+  }
+  
+  .trialId {
+    @apply font-mono text-sm text-purple-700;
+  }
+  
+  .trialTitle {
+    @apply text-sm text-gray-700 mt-1;
+  }
+  
+  .similarityPercentage {
+    @apply text-lg font-bold text-purple-600;
+  }
+  
+  .statisticalSection {
+    @apply bg-blue-50 border border-blue-200 rounded-lg p-4 mt-4;
+  }
+  
+  .statisticalTitle {
+    @apply text-lg font-semibold text-blue-900 mb-3;
+  }
+  
+  .statisticalGrid {
+    @apply grid grid-cols-2 gap-4;
+  }
+  
+  .statisticalItem {
+    @apply bg-white rounded-lg p-3 border border-blue-200;
+  }
+  
+  .statisticalLabel {
+    @apply text-sm text-blue-700;
+  }
+  
+  .statisticalValue {
+    @apply text-lg font-bold text-blue-900;
+  }
+  
+  .endpointsSection {
+    @apply space-y-3;
+  }
+  
+  .endpointCard {
+    @apply border border-gray-200 rounded-lg p-3;
+  }
+  
+  .endpointHeader {
+    @apply flex items-center justify-between mb-2;
+  }
+  
+  .endpointType {
+    @apply text-sm px-2 py-1 rounded font-medium;
+  }
+  
+  .primaryEndpoint {
+    @apply bg-green-100 text-green-800;
+  }
+  
+  .secondaryEndpoint {
+    @apply bg-blue-100 text-blue-800;
+  }
+  
+  .proceduralEndpoint {
+    @apply bg-purple-100 text-purple-800;
+  }
+  
+  .endpointName {
+    @apply font-medium text-gray-900;
+  }
+  
+  .endpointDescription {
+    @apply text-sm text-gray-600;
+  }
+  
+  .actionButtons {
+    @apply flex space-x-3 mt-6;
+  }
+  
+  .primaryButton {
+    @apply px-4 py-2 bg-blue-600 text-white rounded-md hover:bg-blue-700 transition-colors;
+  }
+  
+  .secondaryButton {
+    @apply px-4 py-2 border border-gray-300 text-gray-700 rounded-md hover:bg-gray-50 transition-colors;
+  }
+  
+  .emptyState {
+    @apply text-center py-12;
+  }
+  
+  .emptyIcon {
+    @apply mx-auto h-12 w-12 text-gray-400 mb-4;
+  }
+  
+  .emptyTitle {
+    @apply text-lg font-medium text-gray-900 mb-2;
+  }
+  
+  .emptyDescription {
+    @apply text-gray-500;
+  }

@@ -1,0 +1,42 @@
+{
+  "doc_id": "proposal-eafd3627-3b06-49c9-b2ab-c743f3122106",
+  "chunk_seq": 4,
+  "questions": [
+    {
+      "question_id": "p.20.008",
+      "question_text": "REQ-008: Describe your approach to cybersecurity, vulnerability management, and incident response.",
+      "question_type": "indirect",
+      "context": "Security approach description"
+    },
+    {
+      "question_id": "p.20.009",
+      "question_text": "REQ-009: Provide a high-level cost estimate for your proposed compute and store solution for a representative Air Force base, including assumptions, cost drivers, and pricing methodology.",
+      "question_type": "indirect",
+      "context": "Cost estimation for compute and storage solution"
+    },
+    {
+      "question_id": "p.21.010",
+      "question_text": "REQ-010: Describe how your pricing model scales as additional bases or mission requirements are added. Include a breakout of fixed versus variable costs, license models, and any volume discounting or tiered pricing that would apply.",
+      "question_type": "indirect",
+      "context": "Pricing model scalability details"
+    },
+    {
+      "question_id": "p.21.011",
+      "question_text": "REQ-011: Describe how artificial intelligence (AI), machine learning (ML), predictive analytics, or other advanced techniques could be incorporated into your compute and store offering to improve performance, optimize resource utilization, automate scaling, detect anomalies, or enhance cyber defense.",
+      "question_type": "indirect",
+      "context": "Integration of advanced technologies in compute and store offering"
+    },
+    {
+      "question_id": "p.22.012",
+      "question_text": "REQ-012: Identify any AI-based tools or services integrated with your solution (e.g., predictive autoscaling, anomaly detection, automated remediation, self-healing infrastructure). Explain how these capabilities would support Air Force missions and address any Department of Defense compliance considerations.",
+      "question_type": "indirect",
+      "context": "AI-based tools and support for Air Force missions"
+    },
+    {
+      "question_id": "p.22.013",
+      "question_text": "REQ-013: Responses shall not exceed twenty (20) 8.5x11-inch, single-spaced, single-sided pages. Use 12-point Times New Roman font. Submit responses electronically (PDF format preferred) by e-mail to the Contract Specialist, Program Manager, and Deputy Program Manager no later than 1500 hours Eastern Time on 3 January 2019.",
+      "question_type": "requirement",
+      "context": "Submission instructions for proposal"
+    }
+  ]
+}

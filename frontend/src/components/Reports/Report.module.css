@@ -1,0 +1,53 @@
+.Report {
+    padding: 20px;
+    background-color: #fff;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    }
+.ReportTitle {
+    font-size: 24px;
+    font-weight: bold;
+    color: #333;
+    margin-bottom: 16px;
+    }
+.ReportContent {
+    font-size: 14px;
+    color: #555;
+    line-height: 1.6;
+    }
+
+.ReportTable {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 16px;
+    }
+
+.ReportTable th, .ReportTable td {
+    border: 1px solid #ddd;
+    padding: 8px;
+    text-align: left;
+    }
+.ReportTable th {
+    background-color: #f4f4f4;
+    font-weight: bold;
+    }
+.ReportTable tr:nth-child(even) {
+    background-color: #f9f9f9;
+    }
+.ReportTable tr:hover {
+    background-color: #f1f1f1;
+    }
+.ReportButton {
+    background-color: #5393f7;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+
+    border-radius: 4px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+    margin-top: 16px;
+    }
+.ReportButton:hover {
+    background-color: #357ae8;
+    }     

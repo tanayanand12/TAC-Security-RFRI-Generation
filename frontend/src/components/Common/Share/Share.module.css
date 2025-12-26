@@ -1,0 +1,127 @@
+/* Modal Overlay */
+.overlay {
+  @apply fixed inset-0 bg-black bg-opacity-50 flex items-center justify-center z-50 p-4;
+  backdrop-filter: blur(4px);
+}
+
+/* Container Styles */
+.container {
+  @apply bg-white rounded-2xl shadow-lg border border-gray-100 p-6 max-w-md w-full mx-auto;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', sans-serif;
+  animation: modalSlideIn 0.3s ease-out;
+}
+
+@keyframes modalSlideIn {
+  from {
+    opacity: 0;
+    transform: scale(0.95) translateY(-20px);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1) translateY(0);
+  }
+}
+
+/* Header Styles */
+.header {
+  @apply flex items-center justify-between mb-6;
+}
+
+.title {
+  @apply text-2xl font-normal text-blue-500;
+  margin: 0;
+}
+
+.closeButton {
+  @apply w-8 h-8 flex items-center justify-center text-gray-400 hover:text-gray-600 text-2xl font-light border-0 cursor-pointer bg-transparent;
+}
+
+.closeButton:focus {
+  @apply outline-none;
+}
+
+/* Platforms Grid */
+.platformsGrid {
+  @apply grid grid-cols-5 gap-4 mb-6;
+}
+
+
+.placeholderIcon {
+  @apply w-6 h-6 bg-gray-200 rounded;
+}
+
+/* URL Section */
+.urlSection {
+  @apply mb-4;
+}
+
+.inputContainer {
+  @apply relative flex items-center;
+}
+
+.urlInput {
+  @apply w-full px-4 py-3 pr-12 border-2 border-blue-500 rounded-xl text-sm text-gray-700 bg-white focus:outline-none;
+}
+
+.copyButton {
+  @apply absolute right-3 w-8 h-8 flex items-center justify-center bg-blue-500 text-white rounded-md border-0 cursor-pointer hover:bg-blue-600 transition-colors duration-200;
+}
+
+.copyIcon {
+  @apply w-4 h-4;
+}
+
+/* Divider */
+.divider {
+  @apply w-full h-px bg-gray-200 my-6;
+}
+
+/* Download Section */
+.downloadSection {
+  @apply text-left;
+}
+
+.downloadTitle {
+  @apply text-2xl font-normal text-blue-500 mb-4;
+  margin: 0;
+}
+
+.downloadGrid {
+  @apply flex gap-3;
+}
+
+.downloadButton {
+  @apply px-6 py-3 border-2 border-gray-200 rounded-xl text-base font-medium text-gray-700 bg-white hover:border-blue-300 hover:bg-blue-50 transition-all duration-200 cursor-pointer;
+}
+
+.downloadButton:focus {
+  @apply outline-none ring-2 ring-blue-500 ring-opacity-50;
+}
+
+.activeDownload {
+  @apply border-blue-500 bg-blue-50 text-blue-700;
+}
+
+/* Responsive adjustments */
+@media (max-width: 480px) {
+  .container {
+    @apply p-4 mx-4;
+  }
+  
+  .platformsGrid {
+    @apply grid-cols-4 gap-3;
+  }
+  
+  .platformButton {
+    width: 56px;
+    height: 56px;
+  }
+  
+  .downloadGrid {
+    @apply flex-col;
+  }
+  
+  .downloadButton {
+    @apply w-full;
+  }
+}

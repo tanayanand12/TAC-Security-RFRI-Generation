@@ -1,0 +1,346 @@
+/* Professional Government Proposal PDF Styling */
+
+@page {
+    size: letter;
+    margin: 0.75in;
+    
+    @bottom-right {
+        content: "Page " counter(page);
+        font-size: 9pt;
+        color: #666;
+    }
+}
+
+@page:first {
+    counter-reset: page 0;
+    @bottom-right {
+        content: "";
+    }
+    background: url('tac.png') no-repeat center center;
+    background-size: 100% 60%;
+}
+
+body {
+    font-family: 'Helvetica', 'Arial', sans-serif;
+    font-size: 11pt;
+    line-height: 1.6;
+    color: #333;
+    max-width: 100%;
+}
+
+/* Headers */
+h1 {
+    color: #1A5276;
+    font-size: 24pt;
+    font-weight: bold;
+    margin-top: 0.5in;
+    margin-bottom: 0.3in;
+    page-break-after: avoid;
+    border-bottom: 2pt solid #1A5276;
+    padding-bottom: 0.1in;
+}
+
+h2 {
+    color: #003366;
+    font-size: 16pt;
+    font-weight: bold;
+    margin-top: 0.3in;
+    margin-bottom: 0.15in;
+    page-break-after: avoid;
+}
+
+h3 {
+    color: #004080;
+    font-size: 13pt;
+    font-weight: bold;
+    margin-top: 0.2in;
+    margin-bottom: 0.1in;
+    page-break-after: avoid;
+}
+
+h4 {
+    color: #0059b3;
+    font-size: 12pt;
+    font-weight: bold;
+    margin-top: 0.15in;
+    margin-bottom: 0.08in;
+}
+
+/* Paragraphs */
+p {
+    margin-bottom: 0.15in;
+    text-align: justify;
+}
+
+/* Lists */
+ul, ol {
+    margin-left: 0.3in;
+    margin-bottom: 0.15in;
+}
+
+li {
+    margin-bottom: 0.08in;
+}
+
+/* Tables */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 0.2in 0;
+    font-size: 10pt;
+    table-layout: fixed;  /* Fixed layout for better text wrapping */
+}
+
+th {
+    background-color: #003366;
+    color: white;
+    padding: 0.1in;
+    text-align: left;
+    font-weight: bold;
+    border: 1pt solid #003366;
+}
+
+td {
+    padding: 0.08in;
+    border: 1pt solid #ccc;
+    vertical-align: top;
+    word-wrap: break-word;  /* Break long words */
+    overflow-wrap: break-word;  /* Modern browsers */
+    white-space: normal;  /* Allow text wrapping */
+}
+
+tr:nth-child(even) {
+    background-color: #f9f9f9;
+}
+
+/* Blockquotes (for callouts/highlights) */
+blockquote {
+    background-color: #e8f4f8;
+    border-left: 4pt solid #1A5276;
+    padding: 0.15in;
+    margin: 0.2in 0;
+    font-style: italic;
+}
+
+/* Code blocks */
+code {
+    background-color: #f5f5f5;
+    padding: 0.02in 0.05in;
+    font-family: 'Courier New', monospace;
+    font-size: 10pt;
+    border-radius: 2pt;
+}
+
+pre {
+    background-color: #f5f5f5;
+    padding: 0.15in;
+    border-left: 3pt solid #1A5276;
+    overflow-x: auto;
+    font-size: 9pt;
+    margin: 0.15in 0;
+}
+
+pre code {
+    background-color: transparent;
+    padding: 0;
+}
+
+/* Strong/Bold */
+strong, b {
+    font-weight: bold;
+    color: #003366;
+}
+
+/* Emphasis/Italic */
+em, i {
+    font-style: italic;
+}
+
+/* Links */
+a {
+    color: #1A5276;
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+/* Page breaks */
+.page-break {
+    page-break-after: always;
+}
+
+.no-break {
+    page-break-inside: avoid;
+}
+
+/* Cover page specific */
+.cover-page {
+    /* Full-page flex layout so cover content is centered */
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    height: 100vh;
+    width: 100%;
+    position: relative; /* for watermark pseudo-element */
+}
+
+/* Watermark on cover page */
+.cover-page::before {
+    content: "";
+    position: absolute;
+    top: 0; left: 0; right: 0; bottom: 0;
+    z-index: 0;
+    pointer-events: none;
+}
+
+/* Ensure cover content stays above the watermark */
+.cover-page > * { position: relative; z-index: 1; }
+
+/* Support custom <proposal-cover> element emitted by editor */
+proposal-cover {
+    /* Full-page flex layout */
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    height: 100vh;
+    width: 100%;
+    
+    page-break-after: always; /* force next content to start on a new page */
+}
+
+/* Normalize cover headings inside custom tag */
+proposal-cover .cover-title {
+    font-size: 28pt;
+    font-weight: bold;
+    color: #1A5276;
+    margin-bottom: 0.5in;
+}
+
+proposal-cover .cover-subtitle {
+    font-size: 18pt;
+    color: #003366;
+    margin-bottom: 0.3in;
+}
+
+.cover-title {
+    font-size: 28pt;
+    font-weight: bold;
+    color: #1A5276;
+    margin-bottom: 0.5in;
+}
+
+.cover-subtitle {
+    font-size: 18pt;
+    color: #003366;
+    margin-bottom: 0.3in;
+}
+
+.cover-info {
+    font-size: 12pt;
+    color: #666;
+    margin-top: 1in;
+}
+
+/* Section numbering */
+.section-number {
+    color: #1A5276;
+    font-weight: bold;
+}
+
+/* Criteria matrix specific */
+.criteria-table {
+    font-size: 9pt;
+}
+
+.criteria-table th {
+    font-size: 9pt;
+}
+
+.criteria-table td {
+    font-size: 9pt;
+    line-height: 1.4;  /* Better readability */
+    padding: 0.1in;
+}
+
+/* Column widths for criteria table */
+.criteria-table th:nth-child(1),
+.criteria-table td:nth-child(1) {
+    width: 10%;  /* Req ID */
+}
+
+.criteria-table th:nth-child(2),
+.criteria-table td:nth-child(2) {
+    width: 30%;  /* Requirement */
+}
+
+.criteria-table th:nth-child(3),
+.criteria-table td:nth-child(3) {
+    width: 50%;  /* Response */
+}
+
+.criteria-table th:nth-child(4),
+.criteria-table td:nth-child(4) {
+    width: 10%;  /* Status */
+    text-align: center;
+}
+
+/* Cost table specific */
+.cost-table {
+    margin: 0.2in 0;
+}
+
+.cost-total {
+    background-color: #e8f4f8;
+    font-weight: bold;
+}
+
+/* Timeline table */
+.timeline-table th {
+    background-color: #004080;
+}
+
+/* Testimonials */
+.testimonial {
+    background-color: #f9f9f9;
+    border-left: 3pt solid #1A5276;
+    padding: 0.15in;
+    margin: 0.15in 0;
+    font-style: italic;
+}
+
+.testimonial-author {
+    font-weight: bold;
+    font-style: normal;
+    color: #003366;
+    margin-top: 0.08in;
+}
+
+/* Footer styling */
+.footer {
+    font-size: 9pt;
+    color: #666;
+    text-align: center;
+    margin-top: 0.3in;
+}
+
+/* Print optimization */
+@media print {
+    body {
+        font-size: 11pt;
+    }
+    
+    h1, h2, h3 {
+        page-break-after: avoid;
+    }
+    
+    table, figure {
+        page-break-inside: avoid;
+    }
+}
+

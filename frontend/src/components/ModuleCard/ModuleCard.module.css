@@ -1,0 +1,72 @@
+.moduleCard {
+  background: #ecf1f8;
+  border-radius: 16px;
+  box-shadow: 0 1px 2px rgba(15, 23, 42, 0.04);
+  padding: 32px 24px 24px 24px;
+  width: 320px;
+  min-height: 380px;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  position: relative;
+}
+
+.circle {
+  width: 56px;
+  height: 56px;
+  background: #7baaf7;
+  border-radius: 50%;
+  position: absolute;
+  top: 32px;
+  left: 32px;
+}
+
+.title {
+  color: #5393f7;
+  font-size: 16px;
+  font-weight: 600;
+  margin-top: 120px;
+  margin-bottom: 12px;
+}
+
+.description {
+  color: #222a36;
+  font-size: 12px;
+  margin-bottom: 32px;
+}
+
+.actions {
+  display: flex;
+  align-items: center;
+  gap: 32px;
+}
+
+.askAi {
+  background: #5393f7;
+  color: #fff;
+  font-size: 16px;
+  font-weight: 500;
+  border: none;
+  border-radius: 10px;
+  padding: 10px 0;
+  width: 180px;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+.askAi:hover {
+  background: #357ae8;
+}
+
+.view {
+  background: none;
+  color: #5393f7;
+  font-size: 22px;
+  font-weight: 500;
+  border: none;
+  cursor: pointer;
+  padding: 0;
+  transition: color 0.2s;
+}
+.view:hover {
+  color: #357ae8;
+}

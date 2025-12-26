@@ -1,0 +1,544 @@
+/* Endpoint.module.css */
+
+/* Base Container */
+.container {
+  @apply min-h-screen bg-slate-50 p-4 lg:p-6 max-w-7xl mx-auto;
+}
+
+/* Header Section */
+.header {
+  @apply bg-white rounded-xl shadow-sm border border-slate-200 p-6 lg:p-8 mb-6 text-center;
+  background: linear-gradient(135deg, #ffffff 0%, #f8fafc 100%);
+}
+
+.title {
+  @apply text-2xl lg:text-3xl font-bold text-slate-900 mb-3;
+  background: linear-gradient(135deg, #1e293b 0%, #475569 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.subtitle {
+  @apply text-base lg:text-lg text-slate-600 leading-relaxed max-w-3xl mx-auto;
+}
+
+/* Layout Grid */
+.mainGrid {
+  @apply grid grid-cols-1 lg:grid-cols-3 gap-6;
+}
+
+/* Card Components */
+.card {
+  @apply bg-white rounded-xl shadow-sm border border-slate-200 overflow-hidden;
+  backdrop-filter: blur(10px);
+  transition: all 0.3s ease;
+}
+
+.card:hover {
+  @apply shadow-md;
+  transform: translateY(-1px);
+}
+
+.cardHeader {
+  @apply flex items-center justify-between p-6 pb-4 border-b border-slate-100;
+  background: linear-gradient(135deg, #f8fafc 0%, #ffffff 100%);
+}
+
+.cardTitle {
+  @apply text-lg lg:text-xl font-semibold text-slate-900 flex items-center;
+}
+
+.cardIcon {
+  @apply mr-3 text-slate-600;
+}
+
+/* Query Section */
+.querySection {
+  @apply p-6 space-y-6;
+}
+
+.inputGroup {
+  @apply space-y-3;
+}
+
+.inputLabel {
+  @apply block text-sm font-medium text-slate-700;
+}
+
+.queryInput {
+  @apply w-full px-4 py-3 border border-slate-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-slate-500 focus:border-transparent transition-all duration-200;
+  resize: vertical;
+  min-height: 80px;
+  background: #fafafa;
+}
+
+.queryInput:focus {
+  background: #ffffff;
+  box-shadow: 0 0 0 3px rgba(71, 85, 105, 0.1);
+}
+
+.configRow {
+  @apply grid grid-rows-1 md:grid-rows-2 gap-6;
+}
+
+.select {
+  @apply w-full px-4 py-3 border border-slate-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-slate-500 focus:border-transparent transition-all duration-200 bg-white;
+}
+
+.checkboxGroup {
+  @apply space-y-3;
+}
+
+.checkboxItem {
+  @apply flex items-center;
+}
+
+.checkbox {
+  @apply w-4 h-4 text-slate-600 border-slate-300 rounded focus:ring-slate-500 transition-colors;
+}
+
+.checkboxLabel {
+  @apply text-sm text-slate-700 ml-3 font-medium;
+}
+
+.analyzeButton {
+  @apply w-full bg-slate-900 text-white py-3 px-6 rounded-lg hover:bg-slate-800 focus:outline-none focus:ring-2 focus:ring-slate-500 focus:ring-offset-2 disabled:opacity-50 disabled:cursor-not-allowed transition-all duration-200 font-medium;
+  box-shadow: 0 4px 12px rgba(15, 23, 42, 0.15);
+}
+
+.analyzeButton:hover:not(:disabled) {
+  transform: translateY(-1px);
+  box-shadow: 0 6px 20px rgba(15, 23, 42, 0.2);
+}
+
+/* Results Container */
+.resultsContainer {
+  @apply lg:col-span-2 space-y-6;
+}
+
+/* Empty State */
+.emptyState {
+  @apply text-center py-16 bg-white rounded-xl shadow-sm border border-slate-200;
+}
+
+.emptyIcon {
+  @apply mx-auto h-16 w-16 text-slate-400 mb-6;
+}
+
+.emptyTitle {
+  @apply text-xl font-semibold text-slate-900 mb-3;
+}
+
+.emptyDescription {
+  @apply text-slate-500 max-w-md mx-auto;
+}
+
+/* Error State */
+.errorCard {
+  @apply bg-red-50 border border-red-200 rounded-xl p-6 flex items-start gap-4;
+}
+
+.errorIcon {
+  @apply text-red-600 flex-shrink-0 mt-1;
+}
+
+.errorContent {
+  @apply flex-1;
+}
+
+.errorTitle {
+  @apply text-lg font-semibold text-red-900 mb-2;
+}
+
+.errorMessage {
+  @apply text-red-700;
+}
+
+/* Metrics Section */
+.metricsCard {
+  @apply bg-white rounded-xl shadow-sm border border-slate-200 overflow-hidden;
+}
+
+.metricsGrid {
+  @apply grid grid-cols-3 gap-0 mt-6;
+}
+
+.metricItem {
+  @apply text-center p-6 border-r border-slate-100 last:border-r-0;
+  background: linear-gradient(135deg, #f8fafc 0%, #ffffff 100%);
+}
+
+.metricValue {
+  @apply text-2xl lg:text-3xl font-bold text-slate-900 mb-2;
+}
+
+.metricLabel {
+  @apply text-sm text-slate-600 font-medium uppercase tracking-wide;
+}
+
+/* Chart Components */
+.chartContainer {
+  @apply bg-white rounded-xl shadow-sm border border-slate-200 p-6;
+}
+
+.chartTitle {
+  @apply text-lg font-semibold text-slate-900 mb-6 text-center;
+}
+
+.barChart {
+  @apply space-y-4;
+}
+
+.barItem {
+  @apply grid grid-cols-4 gap-4 items-center;
+}
+
+.barLabel {
+  @apply text-sm font-medium text-slate-700;
+}
+
+.barTrack {
+  @apply col-span-2 h-3 bg-slate-100 rounded-full overflow-hidden;
+}
+
+.barFill {
+  @apply h-full bg-gradient-to-r from-slate-600 to-slate-800 rounded-full transition-all duration-700 ease-out;
+}
+
+.barValue {
+  @apply text-sm font-semibold text-slate-700 text-right;
+}
+
+/* Section Headers */
+.sectionTitle {
+  @apply text-lg font-semibold text-slate-900 mb-6 flex items-center;
+}
+
+.sectionIcon {
+  @apply mr-3 text-slate-600;
+}
+
+/* Trials Section */
+.trialsSection {
+  @apply bg-white rounded-xl shadow-sm border border-slate-200 p-6;
+}
+
+.trialsGrid {
+  @apply grid grid-cols-1 lg:grid-cols-2 gap-6;
+}
+
+.trialCard {
+  @apply bg-slate-50 border border-slate-200 rounded-lg p-5 transition-all duration-200 hover:shadow-md;
+}
+
+.trialCard:hover {
+  @apply bg-white;
+  transform: translateY(-1px);
+}
+
+.trialHeader {
+  @apply flex items-center justify-between mb-4;
+}
+
+.trialId {
+  @apply font-semibold text-slate-900;
+}
+
+.trialStatus {
+  @apply flex items-center text-sm text-emerald-600 font-medium;
+}
+
+.statusIcon {
+  @apply mr-2;
+}
+
+.trialContent {
+  @apply space-y-4;
+}
+
+.comparisonText {
+  @apply text-sm text-slate-600 leading-relaxed;
+}
+
+.trialActions {
+  @apply flex gap-3 flex-wrap;
+}
+
+/* Action Buttons */
+.expandButton {
+  @apply inline-flex items-center gap-2 text-sm text-slate-600 hover:text-slate-900 font-medium border border-slate-300 hover:border-slate-400 px-3 py-2 rounded-lg transition-all duration-200 bg-white hover:bg-slate-50;
+}
+
+.modalButton {
+  @apply inline-flex items-center gap-2 text-sm text-slate-600 hover:text-slate-900 font-medium border border-slate-300 hover:border-slate-400 px-3 py-2 rounded-lg transition-all duration-200 bg-white hover:bg-slate-50;
+}
+
+.readMoreButton {
+  @apply inline-flex items-center gap-2 text-sm text-slate-600 hover:text-slate-900 font-medium border border-slate-300 hover:border-slate-400 px-3 py-2 rounded-lg transition-all duration-200 bg-white hover:bg-slate-50;
+}
+
+/* Clinical Trials Table */
+.clinicalTrialsSection {
+  @apply bg-white rounded-xl shadow-sm border border-slate-200 p-6;
+}
+
+.trialsTable {
+  @apply w-full overflow-hidden rounded-lg border border-slate-200;
+}
+
+.tableHeader {
+  @apply grid grid-cols-5 gap-4 p-4 bg-slate-50 border-b border-slate-200;
+}
+
+.tableHeaderCell {
+  @apply text-sm font-semibold text-slate-700 uppercase tracking-wide;
+}
+
+.tableRow {
+  @apply grid grid-cols-5 gap-4 p-4 border-b border-slate-100 hover:bg-slate-50 transition-colors duration-150;
+}
+
+.tableCell {
+  @apply text-sm text-slate-600;
+}
+
+.nctId {
+  @apply font-mono font-medium text-slate-900;
+}
+
+.trialTitle {
+  @apply font-medium text-slate-900;
+}
+
+.enrollmentCount {
+  @apply font-medium text-slate-900;
+}
+
+.sponsorName {
+  @apply text-slate-700;
+}
+
+/* Status Badges */
+.statusBadge {
+  @apply inline-block px-3 py-1 text-xs font-medium rounded-full;
+}
+
+.recruiting {
+  @apply bg-emerald-100 text-emerald-800;
+}
+
+.completed {
+  @apply bg-blue-100 text-blue-800;
+}
+
+.unknown {
+  @apply bg-slate-100 text-slate-700;
+}
+
+/* Local Study Section */
+.localStudySection {
+  @apply bg-white rounded-xl shadow-sm border border-slate-200 p-6;
+}
+
+.studyContent {
+  @apply space-y-4;
+}
+
+.studyText {
+  @apply text-sm text-slate-700 bg-slate-50 p-5 rounded-lg border-l-4 border-slate-400 leading-relaxed;
+}
+
+.studyActions {
+  @apply flex gap-3 flex-wrap;
+}
+
+/* Summary Section */
+.summaryCard {
+  @apply bg-white rounded-xl shadow-sm border border-slate-200 p-6;
+}
+
+.summaryContent {
+  @apply space-y-4;
+}
+
+.summaryText {
+  @apply text-slate-700 bg-slate-50 p-5 rounded-lg leading-relaxed;
+}
+
+.summaryActions {
+  @apply flex gap-3 flex-wrap;
+}
+
+/* Modal Styles */
+.modalOverlay {
+  @apply fixed inset-0 bg-black bg-opacity-50 flex items-center justify-center p-4 z-50;
+  backdrop-filter: blur(4px);
+}
+
+.modalContent {
+  @apply bg-white rounded-xl shadow-2xl max-w-4xl w-full max-h-[90vh] overflow-hidden;
+}
+
+.modalHeader {
+  @apply flex items-center justify-between p-6 border-b border-slate-200 bg-slate-50;
+}
+
+.modalTitle {
+  @apply text-xl font-semibold text-slate-900;
+}
+
+.modalCloseButton {
+  @apply p-2 hover:bg-slate-200 rounded-lg transition-colors duration-150 text-slate-600 hover:text-slate-900;
+}
+
+.modalBody {
+  @apply p-6 overflow-y-auto max-h-[70vh];
+}
+
+.modalText {
+  @apply text-slate-700 leading-relaxed whitespace-pre-wrap;
+  font-size: 15px;
+  line-height: 1.7;
+}
+
+/* Loading Animation */
+.loading {
+  @apply relative text-transparent;
+}
+
+.loading::after {
+  content: '';
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 20px;
+  height: 20px;
+  margin: -10px 0 0 -10px;
+  border: 2px solid transparent;
+  border-top: 2px solid white;
+  border-radius: 50%;
+  animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .container {
+    @apply p-3;
+  }
+  
+  .header {
+    @apply p-4;
+  }
+  
+  .title {
+    @apply text-xl;
+  }
+  
+  .subtitle {
+    @apply text-base;
+  }
+  
+  .cardHeader {
+    @apply p-4;
+  }
+  
+  .querySection {
+    @apply p-4;
+  }
+  
+  .configRow {
+    @apply grid-cols-1 gap-4;
+  }
+  
+  .trialsGrid {
+    @apply grid-cols-1;
+  }
+  
+  .tableHeader,
+  .tableRow {
+    @apply grid-cols-1 gap-2;
+  }
+  
+  .tableHeaderCell,
+  .tableCell {
+    @apply text-xs;
+  }
+  
+  .modalContent {
+    @apply m-2;
+  }
+  
+  .modalHeader {
+    @apply p-4;
+  }
+  
+  .modalBody {
+    @apply p-4;
+  }
+  
+  .trialActions,
+  .studyActions,
+  .summaryActions {
+    @apply flex-col;
+  }
+  
+  .expandButton,
+  .modalButton,
+  .readMoreButton {
+    @apply w-full justify-center;
+  }
+}
+
+/* Enhanced Hover Effects */
+.card:hover .cardIcon {
+  @apply text-slate-700;
+  transform: scale(1.05);
+}
+
+.trialCard:hover .trialId {
+  @apply text-slate-700;
+}
+
+.expandButton:hover,
+.modalButton:hover,
+.readMoreButton:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 2px 8px rgba(71, 85, 105, 0.1);
+}
+
+/* Focus States */
+.queryInput:focus,
+.select:focus {
+  @apply ring-slate-500 border-slate-500;
+}
+
+.analyzeButton:focus {
+  @apply ring-slate-500;
+}
+
+.modalCloseButton:focus {
+  @apply outline-none ring-2 ring-slate-500 ring-offset-2;
+}
+
+/* Animation Classes */
+.fadeIn {
+  animation: fadeIn 0.3s ease-out;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

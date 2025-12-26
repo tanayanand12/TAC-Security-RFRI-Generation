@@ -1,0 +1,202 @@
+// Mock data for RFP/RFI module
+
+export const mockQueueItems = [
+  {
+    id: 1,
+    type: 'RFI',
+    title: 'Zero Trust Architecture Implementation',
+    rfpNumber: 'RFI-2024-101',
+    agency: 'Department of Defense',
+    dueDate: 'Dec 20, 2024',
+    owner: 'Sarah Chen',
+    status: 'In Progress',
+    progress: 65,
+    issuer: 'CISA/DOD',
+    originalSource: 'https://sam.gov/opp/1',
+    description: 'Zero Trust rollout support across enclaves.'
+  },
+  {
+    id: 2,
+    type: 'RFP',
+    title: 'Cloud Security Posture Management',
+    rfpNumber: 'RFP-2024-102',
+    agency: 'DHS',
+    dueDate: 'Dec 22, 2024',
+    owner: 'Michael Rodriguez',
+    status: 'Draft',
+    progress: 30,
+    issuer: 'DHS Cybersecurity Division',
+    originalSource: 'https://sam.gov/opp/2',
+    description: 'CSPM solution for hybrid multi-cloud.'
+  },
+  {
+    id: 3,
+    type: 'RFI',
+    title: 'Incident Response & Forensics',
+    rfpNumber: 'RFI-2024-103',
+    agency: 'GSA',
+    dueDate: 'Dec 18, 2024',
+    owner: 'Jennifer Park',
+    status: 'Review',
+    progress: 85,
+    issuer: 'GSA IT Security Division',
+    originalSource: 'https://sam.gov/opp/3',
+    description: 'IR and DFIR capabilities overview.'
+  },
+  {
+    id: 4,
+    type: 'RFP',
+    title: 'Supply Chain Risk Management',
+    rfpNumber: 'RFP-2024-104',
+    agency: 'DOE',
+    dueDate: 'Dec 25, 2024',
+    owner: 'David Thompson',
+    status: 'Draft',
+    progress: 20,
+    issuer: 'DOE SCRM Office',
+    originalSource: 'https://sam.gov/opp/4',
+    description: 'End-to-end supply chain security.'
+  },
+  {
+    id: 5,
+    type: 'RFQ',
+    title: 'Endpoint Detection Enhancement',
+    rfpNumber: 'RFQ-2024-105',
+    agency: 'HHS',
+    dueDate: 'Dec 28, 2024',
+    owner: 'Priya Patel',
+    status: 'In Progress',
+    progress: 55,
+    issuer: 'HHS OCIO',
+    originalSource: 'https://sam.gov/opp/5',
+    description: 'EDR uplift and correlation.'
+  },
+  {
+    id: 6,
+    type: 'RFI',
+    title: 'Data Loss Prevention Expansion',
+    rfpNumber: 'RFI-2024-106',
+    agency: 'ED',
+    dueDate: 'Jan 3, 2025',
+    owner: 'Alex Johnson',
+    status: 'Review',
+    progress: 72,
+    issuer: 'Department of Education',
+    originalSource: 'https://sam.gov/opp/6',
+    description: 'DLP policy and tooling expansion.'
+  },
+  {
+    id: 7,
+    type: 'RFP',
+    title: 'Modernize Identity & Access Mgmt',
+    rfpNumber: 'RFP-2024-107',
+    agency: 'USDA',
+    dueDate: 'Jan 6, 2025',
+    owner: 'Liam Nguyen',
+    status: 'In Progress',
+    progress: 48,
+    issuer: 'USDA OCIO',
+    originalSource: 'https://sam.gov/opp/7',
+    description: 'IAM modernization including SSO/MFA.'
+  },
+  {
+    id: 8,
+    type: 'RFI',
+    title: 'Secure Data Sharing Platform',
+    rfpNumber: 'RFI-2024-108',
+    agency: 'EPA',
+    dueDate: 'Jan 8, 2025',
+    owner: 'Emily Davis',
+    status: 'Submitted',
+    progress: 100,
+    issuer: 'EPA Science Office',
+    originalSource: 'https://sam.gov/opp/8',
+    description: 'Data platform for inter-agency collaboration.'
+  },
+  {
+    id: 9,
+    type: 'RFP',
+    title: 'Network Segmentation & ZTNA',
+    rfpNumber: 'RFP-2024-109',
+    agency: 'VA',
+    dueDate: 'Jan 10, 2025',
+    owner: 'Olivia Brown',
+    status: 'In Progress',
+    progress: 40,
+    issuer: 'VA OIT',
+    originalSource: 'https://sam.gov/opp/9',
+    description: 'ZTNA and microsegmentation rollout.'
+  },
+  {
+    id: 10,
+    type: 'RFI',
+    title: 'SOC Automation & Enrichment',
+    rfpNumber: 'RFI-2024-110',
+    agency: 'USAF',
+    dueDate: 'Jan 12, 2025',
+    owner: 'Noah Wilson',
+    status: 'Draft',
+    progress: 10,
+    issuer: 'US Air Force',
+    originalSource: 'https://sam.gov/opp/10',
+    description: 'SOAR playbooks, enrichment and response.'
+  }
+];
+
+export const mockResponseTemplate = {
+  what_needs_to_be_filled: [
+    "Does your PaaS solution support standardized authorization and authentication token protocols (i.e., LDAP, OpenID, and other OAUTH or SAML-based protocols)? Does it allow complete access control based on the Department’s security policies?",
+    "Answer: What is the typical pricing model used to develop cost proposals for U.S. Government agencies, departments, or their component organizations?",
+    "Answer: What other pricing model(s) does your organization use in the development of proposals for your relevant technology/services that might be made available to the Department?",
+    "Answer: What features, tools, and/or services does your organization offer with enterprise-level pricing?",
+    "Answer: Does your PaaS solution meter and regulate pricing based on utilization (e.g., user account, API hits, bandwidth usage, data analyzed, storage) in its pricing model?",
+    "Answer: Please provide your general and specific terms and conditions regarding the use of your PaaS solution as deployed in a U.S. Government agency? Please provide an example (if you have one).",
+    "Answer: Do you encrypt all data transmissions, including all server-to-server data transmissions, within data centers, facilities, interfaces, and to edge computing devices?",
+    "Answer: Can your PaaS solution support integration with any legacy or old-technology-based single sign-on (SSO) solutions? If so, with which type of on-prem or legacy systems have you previously integrated with your PaaS solutions?",
+    "Answer: Did the integration require creating/maintaining a customized interface between your PaaS solution and the legacy single sign-on system, a third-party integration tool/software, or did it leverage a capability native to your PaaS?",
+    "Answer: Please provide a glossary of the system/application logs that are available via your PaaS solution for consumption by a SIEM (Security Information and Event Management)."
+  ],
+  what_needs_to_be_created: [
+    "Is modular with the ability to turn off or restrict a module or sub-module as needed",
+    "Includes all the Department's core requirements",
+    "Is based on an open architecture and OMB approved grant standards",
+    "Ensures the system has an advanced security posture for the data and infrastructure",
+    "Is built using a modern technology stack that ensures the underlying tech components do not become outdated before reaching their end of life",
+    "Ensures the system is flexible, adaptable, interoperable, configurable",
+    "Utilizes Advanced Business Intelligence and Collaboration features to allow Program Officers to make more informed decisions with increased communication and visibility into data",
+    "Provides an intuitive user experience",
+    "Is mobile-enabled",
+    "Is highly automated"
+  ],
+  what_needs_to_be_uploaded: [
+    "Is compliant with legislative changes",
+    "Please discuss whether you already have, or describe the approach you would employ, to obtain/maintain SSAE-16/SAS certifications for the deployment of PaaS in support of G5M.",
+    "Does your PaaS solution have the ability to comply with FedRAMP JAB P-ATO Vulnerability Scan Requirements Guidelines?",
+    "Does your PaaS solution have the ability to adhere to FedRAMP Penetration Test Guidance, Version 1.0.1 July 2015?",
+    "Please describe the ways in which your organization would facilitate the Department’s adherence to any standardization compliance factors prescribed by NIST, such as NIST SP 800-115 and SP 800-37 R2.",
+    "Does your solution comply with the 21st Century Integrated Digital Experience Act (IDEA)?",
+    "Please send any questions regarding this RFI via email to ______________@ed.gov by _________, 2021. Verbal questions will NOT be accepted. All questions will be answered via a posting of answers to the beta.sam.gov website. Accordingly, questions shall NOT contain trade secrets or classified information. The Government does not guarantee that questions received will be answered.",
+    "All correspondence must be submitted via e-mail in writing. Submitted files must be 30 pages or fewer in Time New Roman 12-point font with one-inch page margins using MS Word (.docx).",
+    "Please describe your approach to meeting the federal requirements for accessibility."
+  ],
+  risks_red_flags_exclusions: [
+    "MANDATORY: Is modular with the ability to turn off or restrict a module or sub-module as needed",
+    "MANDATORY: Includes all the Department's core requirements",
+    "MANDATORY: Is based on an open architecture and OMB approved grant standards",
+    "MANDATORY: Ensures the system has an advanced security posture for the data and infrastructure",
+    "MANDATORY: Is built using a modern technology stack that ensures the underlying tech components do not become outdated before reaching their end of life",
+    "MANDATORY: Ensures the system is flexible, adaptable, interoperable, configurable",
+    "MANDATORY: Utilizes Advanced Business Intelligence and Collaboration features to allow Program Officers to make more informed decisions with increased communication and visibility into data",
+    "MANDATORY: Provides an intuitive user experience",
+    "MANDATORY: Is mobile-enabled",
+    "MANDATORY: Is highly automated"
+  ],
+  response_strategy_recommendations: [
+    "Eligibility: RED (11.77/100) - NO_GO",
+    "❌ NOT RECOMMENDED: Critical mandatory requirements not met",
+    "Consider passing on this opportunity",
+    "Critical gap: Lack of evidence supporting system modularity and control over modules.",
+    "Critical gap: No explicit confirmation that all specific Department's core requirements are met.",
+    "Critical gap: Lack of evidence of open architecture and compliance with OMB approved grant standards."
+  ]
+};

@@ -1,0 +1,230 @@
+/* Tabbed Message Content Styles */
+.tabbed-message-content {
+    width: 100%;
+    background: #ffffff;
+    border-radius: 12px;
+    overflow: hidden;
+  }
+  
+  .tab-navigation {
+    display: flex;
+    background: #f8fafc;
+    border-bottom: 1px solid #e5e7eb;
+    padding: 0;
+    scrollbar-width: none; /* Firefox */
+    -ms-overflow-style: none; /* IE/Edge */
+  }
+  
+  .tab-navigation::-webkit-scrollbar {
+    display: none; /* Chrome/Safari */
+  }
+  
+  .tab-button {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 14px 20px;
+    background: transparent;
+    border: none;
+    cursor: pointer;
+    font-size: 0.95rem;
+    font-weight: 500;
+    color: black;
+    transition: all 0.2s ease;
+    position: relative;
+    white-space: nowrap;
+    min-width: fit-content;
+  }
+  
+  .tab-button:hover {
+    background: #f1f5f9;
+    color: black;
+  }
+  
+  .tab-button.active {
+    color: #3b82f6;
+    background: #ffffff;
+  }
+  
+  .tab-button.active::before {
+    content: '';
+    position: absolute;
+    bottom: -1px;
+    left: 0;
+    right: 0;
+    height: 1px;
+    background: #ffffff;
+  }
+  
+  .tab-label {
+    font-weight: inherit;
+  }
+  
+  .content-indicator {
+    width: 6px;
+    height: 6px;
+    background: #10b981;
+    border-radius: 50%;
+    flex-shrink: 0;
+  }
+  
+  .source-count {
+    background: #3b82f6;
+    color: #ffffff;
+    font-size: 0.75rem;
+    font-weight: 600;
+    padding: 2px 6px;
+    border-radius: 10px;
+    min-width: 18px;
+    text-align: center;
+    line-height: 1.2;
+  }
+  
+  .tab-button.active .source-count {
+    background: #1d4ed8;
+  }
+  
+  .tab-content {
+    background: #ffffff;
+    min-height: 200px;
+  }
+  
+  .response-tab {
+    padding: 24px;
+    line-height: 1.6;
+  }
+  
+  .sources-tab {
+    padding: 0;
+  }
+  
+  /* Responsive adjustments */
+  @media (max-width: 768px) {
+    .tab-button {
+      padding: 12px 16px;
+      font-size: 0.9rem;
+    }
+    
+    .response-tab {
+      padding: 20px 16px;
+    }
+    
+    .tab-navigation {
+      padding: 0 4px;
+    }
+  }
+  
+  @media (max-width: 480px) {
+    .tab-button {
+      padding: 12px 14px;
+      font-size: 0.875rem;
+    }
+    
+    .response-tab {
+      padding: 16px 12px;
+    }
+    
+    .source-count {
+      font-size: 0.7rem;
+      padding: 1px 5px;
+    }
+  }
+  
+  /* Dark mode support */
+  @media (prefers-color-scheme: dark) {
+   
+    
+    .tab-navigation {
+      border-bottom-color: #374151;
+    }
+    
+    .tab-button {
+      color: black;
+    }
+    
+    .tab-button:hover {
+      color: black;
+    }
+    
+    .tab-button.active {
+      color: #60a5fa;
+      border-bottom-color: #60a5fa;
+    }
+    
+    .tab-button.active::before {
+      background: #1f2937;
+    }
+    
+    .content-indicator {
+      background: #34d399;
+    }
+    
+    .source-count {
+      background: #3b82f6;
+    }
+    
+    .tab-button.active .source-count {
+      background: #2563eb;
+    }
+    
+  }
+  
+  /* Enhanced visual states */
+  .tab-button:focus-visible {
+    outline: 2px solid #3b82f6;
+    outline-offset: -2px;
+  }
+  
+  .tab-button:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+  }
+  
+  /* Smooth content transitions */
+  .response-tab,
+  .sources-tab {
+    animation: fadeIn 0.2s ease-in;
+  }
+  
+  @keyframes fadeIn {
+    from {
+      opacity: 0;
+      transform: translateY(4px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+  
+  /* Custom scrollbar for tab navigation on larger screens */
+  @media (min-width: 769px) {
+    .tab-navigation {
+      scrollbar-width: thin;
+      scrollbar-color: #cbd5e1 #f1f5f9;
+    }
+    
+    .tab-navigation::-webkit-scrollbar {
+      display: block;
+      height: 3px;
+    }
+    
+    .tab-navigation::-webkit-scrollbar-track {
+      background: #f1f5f9;
+    }
+    
+    .tab-navigation::-webkit-scrollbar-thumb {
+      background: #cbd5e1;
+      border-radius: 3px;
+    }
+  }
+  
+  /* Accessibility improvements */
+  @media (prefers-reduced-motion: reduce) {
+    .tab-button,
+    .response-tab,
+    .sources-tab {
+      transition: none;
+      animation: none;
+    }
+  }

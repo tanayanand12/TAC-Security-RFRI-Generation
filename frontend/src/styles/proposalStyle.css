@@ -1,0 +1,246 @@
+ /* Scoped Proposal Styles for TipTap editor */
+
+.proposal-style {
+  font-family: 'Helvetica', 'Arial', sans-serif;
+  font-size: 11pt;
+  line-height: 1.6;
+  color: #333;
+}
+
+/* Headers */
+.proposal-style h1 {
+  color: #1A5276;
+  font-size: 24pt;
+  font-weight: bold;
+  margin-top: 0.5in;
+  margin-bottom: 0.3in;
+  border-bottom: 2pt solid #1A5276;
+  padding-bottom: 0.1in;
+}
+
+.proposal-style h2 {
+  color: #003366;
+  font-size: 16pt;
+  font-weight: bold;
+  margin-top: 0.3in;
+  margin-bottom: 0.15in;
+}
+
+.proposal-style h3 {
+  color: #004080;
+  font-size: 13pt;
+  font-weight: bold;
+  margin-top: 0.2in;
+  margin-bottom: 0.1in;
+}
+
+.proposal-style h4 {
+  color: #0059b3;
+  font-size: 12pt;
+  font-weight: bold;
+  margin-top: 0.15in;
+  margin-bottom: 0.08in;
+}
+
+/* Paragraphs */
+.proposal-style p {
+  margin-bottom: 0.15in;
+  text-align: justify;
+  overflow-wrap: anywhere;
+  word-break: break-word;
+}
+
+/* Lists */
+.proposal-style ul,
+.proposal-style ol {
+  margin-left: 0.3in;
+  margin-bottom: 0.15in;
+}
+
+.proposal-style li {
+  margin-bottom: 0.08in;
+  overflow-wrap: anywhere;
+  word-break: break-word;
+}
+
+/* Tables */
+.proposal-style table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 0.2in 0;
+  font-size: 10pt;
+  table-layout: fixed;
+}
+
+.proposal-style th {
+  background-color: #003366;
+  color: white;
+  padding: 0.1in;
+  text-align: left;
+  font-weight: bold;
+  border: 1pt solid #003366;
+}
+
+.proposal-style td {
+  padding: 0.08in;
+  border: 1pt solid #ccc;
+  vertical-align: top;
+  word-wrap: break-word;
+  overflow-wrap: break-word;
+  white-space: normal;
+}
+
+.proposal-style tr:nth-child(even) {
+  background-color: #f9f9f9;
+}
+
+/* Blockquotes */
+.proposal-style blockquote {
+  background-color: #e8f4f8;
+  border-left: 4pt solid #1A5276;
+  padding: 0.15in;
+  margin: 0.2in 0;
+  font-style: italic;
+}
+
+/* Code blocks */
+.proposal-style code {
+  background-color: #f5f5f5;
+  padding: 0.02in 0.05in;
+  font-family: 'Courier New', monospace;
+  font-size: 10pt;
+  border-radius: 2pt;
+  overflow-wrap: anywhere;
+  word-break: break-word;
+}
+
+.proposal-style pre {
+  background-color: #f5f5f5;
+  padding: 0.15in;
+  border-left: 3pt solid #1A5276;
+  overflow-x: hidden;
+  font-size: 9pt;
+  margin: 0.15in 0;
+  white-space: pre-wrap;
+  word-break: break-word;
+  overflow-wrap: anywhere;
+}
+
+.proposal-style pre code {
+  background-color: transparent;
+  padding: 0;
+  white-space: pre-wrap;
+  word-break: break-word;
+  overflow-wrap: anywhere;
+}
+
+/* Strong/Emphasis */
+.proposal-style strong,
+.proposal-style b { font-weight: bold; color: #003366; }
+.proposal-style em,
+.proposal-style i { font-style: italic; }
+
+/* Links */
+.proposal-style a { color: #1A5276; text-decoration: none; }
+.proposal-style a:hover { text-decoration: underline; }
+
+/* Utility classes used by content */
+.proposal-style .page-break { break-after: page; }
+.proposal-style .no-break { break-inside: avoid; }
+
+/* Cover page classes (still useful visually in editor) */
+.proposal-style .cover-page { text-align: center; padding-top: 2rem; }
+.proposal-style .cover-title { font-size: 28pt; font-weight: bold; color: #1A5276; margin-bottom: 1.5rem; border-bottom: none; }
+.proposal-style .cover-subtitle { font-size: 18pt; color: #003366; margin-bottom: 1rem; }
+.proposal-style .cover-info { font-size: 12pt; color: #666; margin-top: 1.5rem; }
+
+/* Criteria matrix */
+.proposal-style .criteria-table { font-size: 9pt; }
+.proposal-style .criteria-table th { font-size: 9pt; }
+.proposal-style .criteria-table td { font-size: 9pt; line-height: 1.4; padding: 0.1in; }
+.proposal-style .criteria-table th:nth-child(1),
+.proposal-style .criteria-table td:nth-child(1) { width: 10%; }
+.proposal-style .criteria-table th:nth-child(2),
+.proposal-style .criteria-table td:nth-child(2) { width: 30%; }
+.proposal-style .criteria-table th:nth-child(3),
+.proposal-style .criteria-table td:nth-child(3) { width: 50%; }
+.proposal-style .criteria-table th:nth-child(4),
+.proposal-style .criteria-table td:nth-child(4) { width: 10%; text-align: center; }
+
+/* --- PRINT/PDF LAYOUT SAFEGUARDS --- */
+@page { margin: 0.75in; }
+
+/* Avoid overlapping and orphan headings on page breaks */
+.proposal-style h1,
+.proposal-style h2,
+.proposal-style h3,
+.proposal-style h4 {
+  break-inside: avoid;
+  page-break-inside: avoid;
+}
+
+/* Start new pages for major top-level sections except the very first H1 */
+.proposal-style h1:not(:first-of-type) {
+  break-before: page;
+  page-break-before: always;
+}
+
+/* Keep heading with the first paragraph/list that follows */
+.proposal-style h1 + p,
+.proposal-style h1 + ul,
+.proposal-style h1 + ol,
+.proposal-style h2 + p,
+.proposal-style h2 + ul,
+.proposal-style h2 + ol,
+.proposal-style h3 + p,
+.proposal-style h3 + ul,
+.proposal-style h3 + ol {
+  break-before: avoid;
+  page-break-before: avoid;
+}
+
+/* Table pagination behavior: allow table to split but keep rows intact; repeat headers */
+.proposal-style table { break-inside: auto; page-break-inside: auto; }
+.proposal-style thead { display: table-header-group; }
+.proposal-style tfoot { display: table-footer-group; }
+.proposal-style tr { break-inside: avoid; page-break-inside: avoid; }
+
+/* Lists: allow natural splitting to avoid large blanks */
+.proposal-style ul,
+.proposal-style ol { break-inside: auto; page-break-inside: auto; }
+
+/* Ensure cover and TOC are isolated on their own pages if present */
+.proposal-style .cover-page {
+  break-after: page;
+  page-break-after: always;
+}
+
+.proposal-style .table-of-contents {
+  break-after: page;
+  page-break-after: always;
+}
+
+/* Cover letter section should begin on a fresh page if present */
+.proposal-style .cover-letter,
+.proposal-style h1.cover-letter,
+.proposal-style h2.cover-letter,
+.proposal-style h3.cover-letter {
+  break-before: page;
+  page-break-before: always;
+}
+
+/* Add a small top margin for headings that start a new page to avoid sticking to the top edge */
+@media print {
+  .proposal-style h1,
+  .proposal-style h2,
+  .proposal-style h3 {
+    margin-top: 0.4in;
+  }
+  .proposal-style .cover-page .cover-title { margin-top: 1in; }
+}
+
+/* Remove H1 underline on cover page title in editor/preview */
+.proposal-style h1.cover-title {
+  border-bottom: none;
+  padding-bottom: 0;
+}

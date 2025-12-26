@@ -1,0 +1,269 @@
+/* TrialManagementModule.module.css */
+
+.container {
+    @apply min-h-screen bg-gray-50 p-6;
+  }
+  
+  .header {
+    @apply bg-white rounded-lg shadow-sm border border-gray-200 p-6 mb-6;
+  }
+  
+  .title {
+    @apply text-3xl font-bold text-gray-900 mb-3;
+  }
+  
+  .subtitle {
+    @apply text-lg text-gray-600 leading-relaxed max-w-4xl;
+  }
+  
+  .alertBanner {
+    @apply p-4 rounded-lg mb-6 border-l-4;
+  }
+  
+  .alertCritical {
+    @apply bg-red-50 border-red-500;
+  }
+  
+  .alertWarning {
+    @apply bg-yellow-50 border-yellow-500;
+  }
+  
+  .alertBannerContent {
+    @apply flex items-center justify-between;
+  }
+  
+  .alertText {
+    @apply flex items-center;
+  }
+  
+  .alertCriticalText {
+    @apply text-red-800;
+  }
+  
+  .alertWarningText {
+    @apply text-yellow-800;
+  }
+  
+  .alertIcon {
+    @apply mr-2;
+  }
+  
+  .actionButton {
+    @apply px-3 py-1 text-xs rounded transition-colors;
+  }
+  
+  .criticalAction {
+    @apply bg-red-600 text-white hover:bg-red-700;
+  }
+  
+  .warningAction {
+    @apply bg-yellow-600 text-white hover:bg-yellow-700;
+  }
+  
+  .mainGrid {
+    @apply grid grid-cols-1 lg:grid-cols-3 gap-6;
+  }
+  
+  .card {
+    @apply bg-white rounded-lg shadow-sm border border-gray-200 p-6;
+  }
+  
+  .cardHeader {
+    @apply flex items-center justify-between mb-4;
+  }
+  
+  .cardTitle {
+    @apply text-xl font-semibold text-gray-900 flex items-center;
+  }
+  
+  .cardIcon {
+    @apply mr-3 text-blue-600;
+  }
+  
+  .statusIndicator {
+    @apply text-sm px-2 py-1 rounded-full font-medium;
+  }
+  
+  .statusActive {
+    @apply bg-green-100 text-green-800;
+  }
+  
+  .statusIssues {
+    @apply bg-red-100 text-red-800;
+  }
+  
+  .sitesList {
+    @apply space-y-3;
+  }
+  
+  .siteItem {
+    @apply border border-gray-200 rounded-lg p-3;
+  }
+  
+  .siteHeader {
+    @apply flex items-center justify-between mb-2;
+  }
+  
+  .siteName {
+    @apply font-medium text-gray-900;
+  }
+  
+  .siteStatus {
+    @apply text-xs px-2 py-1 rounded-full font-medium;
+  }
+  
+  .statusOnTrack {
+    @apply bg-green-100 text-green-800;
+  }
+  
+  .statusBehind {
+    @apply bg-yellow-100 text-yellow-800;
+  }
+  
+  .statusCritical {
+    @apply bg-red-100 text-red-800;
+  }
+  
+  .siteMetrics {
+    @apply grid grid-cols-3 gap-4 text-sm;
+  }
+  
+  .metricItem {
+    @apply text-center;
+  }
+  
+  .metricValue {
+    @apply text-lg font-bold text-gray-900;
+  }
+  
+  .metricLabel {
+    @apply text-xs text-gray-600;
+  }
+  
+  .chartContainer {
+    @apply h-64 bg-gray-100 rounded-lg flex items-center justify-center text-gray-500 mb-4;
+  }
+  
+  .dashboardGrid {
+    @apply grid grid-cols-1 md:grid-cols-2 gap-4 mb-6;
+  }
+  
+  .miniChart {
+    @apply h-32 bg-gray-100 rounded flex items-center justify-center text-sm text-gray-500;
+  }
+  
+  .queriesList {
+    @apply space-y-2;
+  }
+  
+  .queryItem {
+    @apply flex items-center justify-between p-2 bg-gray-50 rounded;
+  }
+  
+  .queryInfo {
+    @apply flex items-center;
+  }
+  
+  .queryPriority {
+    @apply w-2 h-2 rounded-full mr-3;
+  }
+  
+  .priorityHigh {
+    @apply bg-red-500;
+  }
+  
+  .priorityMedium {
+    @apply bg-yellow-500;
+  }
+  
+  .priorityLow {
+    @apply bg-green-500;
+  }
+  
+  .queryText {
+    @apply text-sm text-gray-700;
+  }
+  
+  .queryAge {
+    @apply text-xs text-gray-500;
+  }
+  
+  .adverseEventsList {
+    @apply space-y-2;
+  }
+  
+  .adverseEvent {
+    @apply border border-gray-200 rounded p-3;
+  }
+  
+  .eventHeader {
+    @apply flex items-center justify-between mb-1;
+  }
+  
+  .eventSeverity {
+    @apply text-xs px-2 py-1 rounded;
+  }
+  
+  .severityMild {
+    @apply bg-green-100 text-green-800;
+  }
+  
+  .severityModerate {
+    @apply bg-yellow-100 text-yellow-800;
+  }
+  
+  .severitySevere {
+    @apply bg-red-100 text-red-800;
+  }
+  
+  .eventDescription {
+    @apply text-sm text-gray-700;
+  }
+  
+  .eventMeta {
+    @apply text-xs text-gray-500 mt-1;
+  }
+  
+  .recommendationBox {
+    @apply bg-blue-50 border border-blue-200 rounded-lg p-4 mt-4;
+  }
+  
+  .recommendationTitle {
+    @apply font-medium text-blue-900 mb-2;
+  }
+  
+  .recommendationList {
+    @apply space-y-1 text-sm text-blue-800;
+  }
+  
+  .statsHeader {
+    @apply grid grid-cols-4 gap-4 mb-6;
+  }
+  
+  .statCard {
+    @apply bg-white rounded-lg p-4 border border-gray-200 text-center;
+  }
+  
+  .statNumber {
+    @apply text-2xl font-bold text-gray-900;
+  }
+  
+  .statLabel {
+    @apply text-sm text-gray-600;
+  }
+  
+  .statTrend {
+    @apply text-xs font-medium mt-1;
+  }
+  
+  .trendUp {
+    @apply text-green-600;
+  }
+  
+  .trendDown {
+    @apply text-red-600;
+  }
+  
+  .trendFlat {
+    @apply text-gray-600;
+  }

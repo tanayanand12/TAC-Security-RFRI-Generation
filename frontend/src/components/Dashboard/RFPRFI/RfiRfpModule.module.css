@@ -1,0 +1,498 @@
+/* RfiRfpModule.module.css */
+
+.container {
+  @apply min-h-screen bg-gray-50 p-6;
+}
+
+/* Stats Grid */
+.statsGrid {
+  @apply grid grid-cols-1 md:grid-cols-4 gap-4 mb-6;
+}
+
+.statCard {
+  @apply bg-white rounded-lg shadow-sm border border-gray-200 p-4;
+}
+
+.statContent {
+  @apply space-y-1;
+}
+
+.statLabel {
+  @apply text-sm text-gray-600 font-medium;
+}
+
+.statValue {
+  @apply text-2xl font-bold text-gray-900;
+}
+
+.statValueUrgent {
+  @apply text-orange-600;
+}
+
+.statValueNegative {
+  @apply text-red-600;
+}
+
+.statValuePositive {
+  @apply text-green-600;
+}
+
+.statSubtext {
+  @apply text-xs text-gray-500;
+}
+
+/* Filters Section */
+.filtersSection {
+  @apply bg-white rounded-lg shadow-sm border border-gray-200 p-4 mb-6 flex flex-col md:flex-row gap-4;
+}
+
+.searchBar {
+  @apply flex-1 relative;
+}
+
+.searchIcon {
+  @apply absolute left-3 top-1/2 transform -translate-y-1/2 text-gray-400;
+}
+
+.searchInput {
+  @apply w-full pl-10 pr-4 py-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-transparent;
+}
+
+.filterGroup {
+  @apply flex items-center gap-3;
+}
+
+.filterIcon {
+  @apply text-gray-400;
+}
+
+.filterSelect {
+  @apply px-3 py-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-transparent bg-white;
+}
+
+/* Queue Section */
+.queueSection {
+  @apply bg-white rounded-lg shadow-sm border border-gray-200 overflow-hidden;
+}
+
+.queueHeader {
+  @apply flex items-center justify-between p-6 border-b border-gray-200;
+}
+
+.queueTitle {
+  @apply text-xl font-semibold text-gray-900;
+}
+
+.queueCount {
+  @apply text-sm px-3 py-1 bg-gray-100 text-gray-700 rounded-full font-medium;
+}
+
+/* Table */
+.tableContainer {
+  @apply overflow-x-auto;
+}
+
+.table {
+  @apply w-full;
+}
+
+.tableHead {
+  @apply bg-gray-50;
+}
+
+.tableHeader {
+  @apply px-6 py-3 text-left text-xs font-medium text-gray-500 uppercase tracking-wider;
+}
+
+.tableBody {
+  @apply bg-white divide-y divide-gray-200;
+}
+
+.tableRow {
+  @apply hover:bg-gray-50 transition-colors;
+}
+
+.tableCell {
+  @apply px-6 py-4 whitespace-nowrap;
+}
+
+/* Type Badge */
+.typeBadge {
+  @apply inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-medium;
+}
+
+.typeRfi {
+  @apply bg-blue-100 text-blue-800;
+}
+
+.typeRfp {
+  @apply bg-purple-100 text-purple-800;
+}
+
+.typeRfq {
+  @apply bg-green-100 text-green-800;
+}
+
+/* Details Cell */
+.detailsCell {
+  @apply space-y-1;
+}
+
+.itemTitle {
+  @apply text-sm font-medium text-gray-900;
+}
+
+.itemNumber {
+  @apply text-xs text-gray-500 font-mono;
+}
+
+/* Icon Cells */
+.agencyCell,
+.dateCell,
+.ownerCell {
+  @apply flex items-center gap-2 text-sm text-gray-700;
+}
+
+.cellIcon {
+  @apply text-gray-400;
+}
+
+/* Status Badge */
+.statusBadge {
+  @apply inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-medium;
+}
+
+.statusInProgress {
+  @apply bg-blue-100 text-blue-800;
+}
+
+.statusDraft {
+  @apply bg-yellow-100 text-yellow-800;
+}
+
+.statusReview {
+  @apply bg-green-100 text-green-800;
+}
+
+.statusSubmitted {
+  @apply bg-purple-100 text-purple-800;
+}
+
+.statusArchived {
+  @apply bg-gray-100 text-gray-800;
+}
+
+/* Progress Cell */
+.progressCell {
+  @apply flex items-center gap-3;
+}
+
+.progressBar {
+  @apply flex-1 h-2 bg-gray-200 rounded-full overflow-hidden;
+}
+
+.progressFill {
+  @apply h-full bg-blue-600 transition-all duration-300;
+}
+
+.progressText {
+  @apply text-sm text-gray-600 font-medium;
+}
+
+/* Action Buttons */
+.actionButtons {
+  @apply flex items-center gap-2;
+}
+
+.actionButton {
+  @apply flex items-center gap-1 px-3 py-1.5 text-sm text-gray-700 hover:bg-gray-100 rounded-md transition-colors;
+}
+
+/* Empty State */
+.emptyState {
+  @apply text-center py-12 px-4;
+}
+
+.emptyIcon {
+  @apply mx-auto h-16 w-16 text-gray-400 mb-4;
+}
+
+.emptyTitle {
+  @apply text-lg font-medium text-gray-900 mb-2;
+}
+
+.emptyDescription {
+  @apply text-gray-500;
+}
+
+/* Modal Overlay */
+.modalOverlay {
+  @apply fixed inset-0 bg-black bg-opacity-50 flex items-center justify-center z-50 p-4;
+}
+
+.modalContent {
+  @apply bg-white rounded-lg shadow-xl w-full max-w-4xl max-h-[90vh] overflow-hidden flex flex-col;
+}
+
+/* Modal Header */
+.modalHeader {
+  @apply flex items-start justify-between p-6 border-b border-gray-200 bg-white;
+}
+
+.modalTitleSection {
+  @apply flex-1;
+}
+
+.modalTitle {
+  @apply text-xl font-semibold text-gray-900 mb-1;
+}
+
+.modalSubtitle {
+  @apply text-sm text-gray-500 font-mono;
+}
+
+.modalActions {
+  @apply flex items-center gap-2;
+}
+
+.modalActionButton {
+  @apply flex items-center gap-2 px-4 py-2 text-sm text-gray-700 border border-gray-300 rounded-md hover:bg-gray-50 transition-colors;
+}
+
+.modalGenerateButton {
+  @apply flex items-center gap-2 px-4 py-2 text-sm text-white bg-pink-600 rounded-md hover:bg-pink-700 transition-colors;
+}
+
+.modalSaveButton {
+  @apply px-4 py-2 text-sm text-white bg-blue-600 rounded-md hover:bg-blue-700 transition-colors;
+}
+
+.modalCloseButton {
+  @apply p-2 text-gray-400 hover:text-gray-600 hover:bg-gray-100 rounded-md transition-colors;
+}
+
+/* Modal Tabs */
+.modalTabs {
+  @apply flex border-b border-gray-200 bg-gray-50 px-6;
+}
+
+.modalTab {
+  @apply px-4 py-3 text-sm font-medium text-gray-600 border-b-2 border-transparent hover:text-gray-900 hover:border-gray-300 transition-colors;
+}
+
+.modalTabActive {
+  @apply text-blue-600 border-blue-600;
+}
+
+/* Modal Body */
+.modalBody {
+  @apply flex-1 overflow-y-auto p-6 bg-white;
+}
+
+/* Overview Content */
+.overviewContent {
+  @apply space-y-6;
+}
+
+.infoSection {
+  @apply space-y-2;
+}
+
+.infoSectionTitle {
+  @apply text-sm font-semibold text-gray-900;
+}
+
+.infoSectionText {
+  @apply text-sm text-gray-700 leading-relaxed;
+}
+
+.sourceLink {
+  @apply text-sm text-blue-600 hover:text-blue-800 hover:underline;
+}
+
+.descriptionSection {
+  @apply space-y-2;
+}
+
+.descriptionSubtitle {
+  @apply text-sm font-medium text-gray-900;
+}
+
+.descriptionText {
+  @apply text-sm text-gray-700 leading-relaxed;
+}
+
+/* PDF Section */
+.pdfSection {
+  @apply border border-gray-200 rounded-lg overflow-hidden;
+}
+
+.pdfHeader {
+  @apply flex items-center gap-2 px-4 py-3 bg-gray-50 border-b border-gray-200;
+}
+
+.pdfViewer {
+  @apply bg-gray-100;
+}
+
+.pdfFrame {
+  @apply w-full h-96 border-0;
+}
+
+/* Timeline Content */
+.timelineContent {
+  @apply space-y-4;
+}
+
+.timelineItem {
+  @apply flex items-center gap-4 p-4 bg-gray-50 rounded-lg;
+}
+
+.timelineIcon {
+  @apply text-blue-600;
+}
+
+.timelineDetails {
+  @apply space-y-1;
+}
+
+.timelineTitle {
+  @apply text-sm font-medium text-gray-900;
+}
+
+.timelineDate {
+  @apply text-sm text-gray-600;
+}
+
+/* Empty Tab State */
+.emptyTabState {
+  @apply text-center py-12;
+}
+
+.emptyTabIcon {
+  @apply mx-auto h-12 w-12 text-gray-400 mb-4;
+}
+
+.emptyTabText {
+  @apply text-gray-500;
+}
+
+/* Requirements Content */
+.requirementsContent {
+  @apply space-y-4;
+}
+
+/* Files Content */
+.filesContent {
+  @apply space-y-4;
+}
+
+/* Edit Modal Specific Styles */
+.editHeader {
+  @apply flex items-center justify-between px-6 py-4 bg-gray-50 border-b border-gray-200;
+}
+
+.editHeaderLeft {
+  @apply flex items-center gap-3;
+}
+
+.editTitle {
+  @apply text-lg font-semibold text-gray-900;
+}
+
+.generateButton {
+  @apply flex items-center gap-2 px-3 py-1.5 text-sm text-pink-600 bg-pink-50 border border-pink-200 rounded-md hover:bg-pink-100 transition-colors;
+}
+
+.viewPlanButton {
+  @apply flex items-center gap-2 px-3 py-1.5 text-sm text-blue-600 hover:bg-blue-50 rounded-md transition-colors;
+}
+
+/* Section Header */
+.sectionHeader {
+  @apply flex items-center justify-between px-6 py-3 border-b border-gray-200;
+}
+
+.sectionTitle {
+  @apply text-sm font-semibold text-gray-900;
+}
+
+.lastEdited {
+  @apply text-xs text-green-600;
+}
+
+/* Edit Content */
+.editContent {
+  @apply relative min-h-[400px];
+}
+
+.editTextarea {
+  @apply w-full min-h-[400px] p-4 text-sm text-gray-700 leading-relaxed border-0 focus:outline-none resize-none;
+}
+
+.generatingOverlay {
+  @apply absolute inset-0 bg-white bg-opacity-90 flex items-center justify-center;
+}
+
+.generatingSpinner {
+  @apply text-center;
+}
+
+.sparkleIcon {
+  @apply mx-auto text-pink-600 animate-pulse mb-2;
+}
+
+.generatingText {
+  @apply text-sm text-gray-600 font-medium;
+}
+
+/* Modal Footer */
+.modalFooter {
+  @apply flex items-center justify-between px-6 py-4 border-t border-gray-200 bg-gray-50;
+}
+
+.footerLeft {
+  @apply flex items-center gap-2;
+}
+
+.footerRight {
+  @apply flex items-center gap-2;
+}
+
+.footerButton {
+  @apply px-4 py-2 text-sm text-gray-700 border border-gray-300 rounded-md hover:bg-gray-50 transition-colors;
+}
+
+.footerCancelButton {
+  @apply px-4 py-2 text-sm text-gray-700 border border-gray-300 rounded-md hover:bg-gray-50 transition-colors;
+}
+
+.footerSaveButton {
+  @apply px-4 py-2 text-sm text-white bg-blue-600 rounded-md hover:bg-blue-700 transition-colors;
+}
+
+/* Loading State */
+.loading {
+  @apply opacity-50 cursor-not-allowed;
+}
+
+/* Error State */
+.errorCard {
+  @apply bg-red-50 border border-red-200 rounded-lg p-4 flex items-start gap-3;
+}
+
+.errorIcon {
+  @apply text-red-600 flex-shrink-0;
+}
+
+.errorContent {
+  @apply flex-1;
+}
+
+.errorTitle {
+  @apply text-sm font-semibold text-red-900 mb-1;
+}
+
+.errorMessage {
+  @apply text-sm text-red-700;
+}

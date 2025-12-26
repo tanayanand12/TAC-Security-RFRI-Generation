@@ -1,0 +1,520 @@
+/* PredictiveEndpointModule.module.css */
+
+.container {
+  @apply min-h-screen bg-gray-50 p-6;
+}
+
+.header {
+  @apply bg-white rounded-lg shadow-sm border border-gray-200 p-6 mb-6;
+}
+
+.title {
+  @apply text-3xl font-bold text-gray-900 mb-3;
+}
+
+.subtitle {
+  @apply text-lg text-gray-600 leading-relaxed max-w-4xl;
+}
+
+.card {
+  @apply bg-white rounded-lg shadow-sm border border-gray-200 p-6;
+}
+
+.mainGrid {
+  @apply grid grid-cols-1 lg:grid-cols-2 gap-6;
+}
+
+.card {
+  @apply bg-white rounded-lg shadow-sm border border-gray-200 p-6;
+}
+
+.cardHeader {
+  @apply flex items-center justify-between mb-4;
+}
+
+.cardTitle {
+  @apply text-xl font-semibold text-gray-900 flex items-center;
+}
+
+.cardIcon {
+  @apply mr-3 text-blue-600;
+}
+
+.statusBadge {
+  @apply text-xs px-2 py-1 rounded-full font-medium;
+}
+
+.statusActive {
+  @apply bg-green-100 text-green-800;
+}
+
+.statusAnalyzing {
+  @apply bg-blue-100 text-blue-800;
+}
+
+.endpointSection {
+  @apply space-y-4;
+}
+
+.endpointCard {
+  @apply border border-gray-200 rounded-lg p-4;
+}
+
+.endpointHeader {
+  @apply flex items-center justify-between mb-3;
+}
+
+.endpointType {
+  @apply text-sm px-2 py-1 rounded font-medium;
+}
+
+.primaryType {
+  @apply bg-green-100 text-green-800;
+}
+
+.secondaryType {
+  @apply bg-blue-100 text-blue-800;
+}
+
+.acceptanceScore {
+  @apply text-lg font-bold;
+}
+
+.scoreHigh {
+  @apply text-green-600;
+}
+
+.scoreMedium {
+  @apply text-yellow-600;
+}
+
+.scoreLow {
+  @apply text-red-600;
+}
+
+.endpointTitle {
+  @apply font-medium text-gray-900 mb-2;
+}
+
+.endpointDescription {
+  @apply text-sm text-gray-600 mb-3;
+}
+
+.predictionDetails {
+  @apply bg-gray-50 rounded p-3 space-y-2;
+}
+
+.predictionItem {
+  @apply flex justify-between text-sm;
+}
+
+.predictionLabel {
+  @apply text-gray-600;
+}
+
+.predictionValue {
+  @apply font-medium text-gray-900;
+}
+
+.recommendationsContainer {
+  @apply space-y-4;
+}
+
+.recommendationCard {
+  @apply border-l-4 rounded-lg p-4;
+}
+
+.recommendationNew {
+  @apply border-green-500 bg-green-50;
+}
+
+.recommendationRefinement {
+  @apply border-blue-500 bg-blue-50;
+}
+
+.recommendationWarning {
+  @apply border-yellow-500 bg-yellow-50;
+}
+
+.recommendationHeader {
+  @apply flex items-center justify-between mb-2;
+}
+
+.recommendationTitle {
+  @apply font-medium;
+}
+
+.recommendationNewTitle {
+  @apply text-green-900;
+}
+
+.recommendationRefinementTitle {
+  @apply text-blue-900;
+}
+
+.recommendationWarningTitle {
+  @apply text-yellow-900;
+}
+
+.recommendationPriority {
+  @apply text-xs px-2 py-1 rounded;
+}
+
+.priorityHigh {
+  @apply bg-red-100 text-red-800;
+}
+
+.priorityMedium {
+  @apply bg-yellow-100 text-yellow-800;
+}
+
+.priorityLow {
+  @apply bg-green-100 text-green-800;
+}
+
+.recommendationText {
+  @apply text-sm mb-2;
+}
+
+.recommendationNewText {
+  @apply text-green-700;
+}
+
+.recommendationRefinementText {
+  @apply text-blue-700;
+}
+
+.recommendationWarningText {
+  @apply text-yellow-700;
+}
+
+.recommendationMeta {
+  @apply text-xs text-gray-500;
+}
+
+.similaritySection {
+  @apply bg-purple-50 border border-purple-200 rounded-lg p-4 mt-6;
+}
+
+.similarityTitle {
+  @apply text-lg font-semibold text-purple-900 mb-3;
+}
+
+.similarityList {
+  @apply space-y-2;
+}
+
+.similarityItem {
+  @apply bg-white border border-purple-200 rounded p-3 flex items-center justify-between;
+}
+
+.similarityInfo {
+  @apply flex-1;
+}
+
+.trialId {
+  @apply font-mono text-sm text-purple-700;
+}
+
+.trialDetails {
+  @apply text-sm text-gray-600 mt-1;
+}
+
+.similarityScore {
+  @apply text-lg font-bold text-purple-600;
+}
+
+.monitoringSection {
+  @apply bg-indigo-50 border border-indigo-200 rounded-lg p-4 mt-4;
+}
+
+.monitoringTitle {
+  @apply text-lg font-semibold text-indigo-900 mb-3 flex items-center;
+}
+
+.monitoringIcon {
+  @apply mr-2;
+}
+
+.chartsContainer {
+  @apply grid grid-cols-1 lg:grid-cols-2 gap-6;
+}
+
+.barChart {
+  @apply bg-white rounded-lg p-4 border border-indigo-200;
+}
+
+.chartTitle {
+  @apply text-sm font-medium text-indigo-900 mb-4;
+}
+
+.barsContainer {
+  @apply space-y-3;
+}
+
+.barItem {
+  @apply space-y-1;
+}
+
+.barLabel {
+  @apply text-xs text-gray-600;
+}
+
+.barWrapper {
+  @apply relative bg-gray-100 rounded-full h-6 flex items-center;
+}
+
+.barFill {
+  @apply bg-blue-500 h-full rounded-full transition-all duration-300;
+}
+
+.barValue {
+  @apply absolute right-2 text-xs font-medium text-gray-700;
+}
+
+.circularCharts {
+  @apply grid grid-cols-1 md:grid-cols-2 gap-4;
+}
+
+.circularChart {
+  @apply bg-white rounded-lg p-4 border border-indigo-200 text-center;
+}
+
+.circularProgress {
+  @apply relative inline-block;
+}
+
+.progressRing {
+  @apply transform -rotate-90;
+}
+
+.progressRingBackground {
+  @apply opacity-20;
+}
+
+.progressRingForeground {
+  @apply transition-all duration-300;
+  stroke-linecap: round;
+}
+
+.progressText {
+  @apply absolute inset-0 flex items-center justify-center text-xl font-bold text-blue-600;
+}
+
+.actionButtons {
+  @apply flex space-x-3 mt-6;
+}
+
+.primaryButton {
+  @apply px-4 py-2 bg-blue-600 text-white rounded-md hover:bg-blue-700 transition-colors;
+}
+
+.secondaryButton {
+  @apply px-4 py-2 border border-gray-300 text-gray-700 rounded-md hover:bg-gray-50 transition-colors;
+}
+
+.loadingSpinner {
+  @apply animate-spin rounded-full h-5 w-5 border-b-2 border-blue-600;
+}
+.searchSection {
+  margin-bottom: 2rem;
+}
+
+.searchContainer {
+  display: flex;
+  gap: 1rem;
+  max-width: 800px;
+}
+
+.searchInput {
+  flex: 1;
+  padding: 0.75rem 1rem;
+  border: 1px solid #d1d5db;
+  border-radius: 0.5rem;
+  font-size: 0.875rem;
+}
+
+.searchButton {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.75rem 1.5rem;
+  background: #3b82f6;
+  color: white;
+  border: none;
+  border-radius: 0.5rem;
+  cursor: pointer;
+}
+
+.searchButton:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.searchIcon {
+  transition: transform 0.2s;
+}
+
+.spinning {
+  animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+
+.endpointContent {
+  margin-top: 1rem;
+}
+
+.placeholderText {
+  text-align: center;
+  color: #6b7280;
+  font-style: italic;
+  padding: 2rem;
+}
+
+.errorMessage {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 1rem;
+  background: #fef2f2;
+  color: #dc2626;
+  border-radius: 0.5rem;
+  margin-bottom: 1rem;
+}
+.queryContainer {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.queryInput {
+  width: 100%;
+  padding: 1rem;
+  border: 1px solid #d1d5db;
+  border-radius: 0.5rem;
+  font-size: 0.875rem;
+  resize: vertical;
+  min-height: 80px;
+  font-family: inherit;
+}
+
+.searchControls {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+}
+
+.advancedToggle {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.5rem 1rem;
+  background: #f3f4f6;
+  border: 1px solid #d1d5db;
+  border-radius: 0.375rem;
+  cursor: pointer;
+  font-size: 0.875rem;
+  transition: background-color 0.2s;
+}
+
+.advancedToggle:hover {
+  background: #e5e7eb;
+}
+
+.advancedParams {
+  margin-top: 1rem;
+  padding: 1.5rem;
+  background: #f9fafb;
+  border: 1px solid #e5e7eb;
+  border-radius: 0.5rem;
+}
+
+.paramsTitle {
+  margin: 0 0 1rem 0;
+  font-size: 1rem;
+  font-weight: 600;
+  color: #374151;
+}
+
+.paramsGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 1rem;
+  margin-bottom: 1rem;
+}
+
+.paramGroup {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+
+.paramLabel {
+  font-size: 0.75rem;
+  font-weight: 500;
+  color: #374151;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.paramInput {
+  padding: 0.5rem;
+  border: 1px solid #d1d5db;
+  border-radius: 0.375rem;
+  font-size: 0.875rem;
+  background: white;
+}
+
+.paramInput:focus {
+  outline: none;
+  border-color: #3b82f6;
+  box-shadow: 0 0 0 1px #3b82f6;
+}
+
+.paramActions {
+  display: flex;
+  justify-content: flex-end;
+}
+
+.resetButton {
+  padding: 0.5rem 1rem;
+  background: #6b7280;
+  color: white;
+  border: none;
+  border-radius: 0.375rem;
+  font-size: 0.875rem;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.resetButton:hover {
+  background: #4b5563;
+}
+
+.searchButton {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.75rem 1.5rem;
+  background: #3b82f6;
+  color: white;
+  border: none;
+  border-radius: 0.5rem;
+  cursor: pointer;
+  font-weight: 500;
+  transition: background-color 0.2s;
+}
+
+.searchButton:hover:not(:disabled) {
+  background: #2563eb;
+}
+
+.searchButton:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}

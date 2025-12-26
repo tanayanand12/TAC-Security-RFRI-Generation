@@ -1,0 +1,184 @@
+.sidebar {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+  background: #ffffff;
+  border-right: 1px solid #e5e7eb;
+}
+
+.expanded {
+  width: 182px;
+}
+
+.collapsed {
+  width: 68px;
+}
+
+/* Blue right stripe as per SVG */
+.sidebar::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  right: 0;
+  width: 1px;
+  height: 100%;
+  background: #3B82F6;
+}
+
+.topSection {
+  padding: 16px 12px 8px 12px;
+}
+
+.brandRow {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 20px;
+  padding:10px 10px
+}
+
+.logo {
+  width: 28px;
+  height: 28px;
+}
+
+.brandText {
+  font-weight: 600;
+  color: #020F20;
+}
+
+.menuGroup {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  width: 100%;
+  padding: 10px 10px;
+  border-radius: 8px;
+  color: #020F20;
+  background: transparent;
+  border: none;
+  cursor: pointer;
+}
+
+.item:hover {
+  background: #f3f4f6;
+}
+
+.itemActive {
+  background: #e8f1fe;
+}
+
+.itemCollapsed {
+  justify-content: center;
+}
+
+.itemIcon {
+  width: 20px;
+  height: 20px;
+}
+
+.itemLabel {
+  font-size: 14px;
+}
+
+.bottomSection {
+  margin-top: auto;
+  padding: 8px 12px 16px 12px;
+}
+
+.logoutWrapper {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  margin-top: 8px;
+}
+
+.logoutBtn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 10px;
+  width: 100%;
+  border-radius: 8px;
+  background: #fff;
+  color: #ef4444; /* red text */
+  border: 1px solid transparent;
+  cursor: pointer;
+  transition: background 150ms, color 150ms, transform 120ms;
+}
+
+.logoutBtn:hover {
+  background: #fff5f5;
+  transform: translateY(-1px);
+}
+
+.logoutBtn svg {
+  width: 18px;
+  height: 18px;
+  color: #ef4444;
+}
+
+.logoutLabel {
+  font-size: 13px;
+  color: #ef4444;
+  font-weight: 600;
+}
+
+/* Collapsed sidebar styles: show only circular red icon */
+.collapsed .logoutWrapper {
+  justify-content: center;
+}
+
+.collapsed .logoutBtn {
+  padding: 8px;
+  border-radius: 9999px;
+  background: #fff;
+}
+
+.collapsed .logoutBtn svg {
+  color: #ef4444;
+}
+
+.collapsed .logoutLabel {
+  display: none;
+}
+
+.collapseBtn {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  width: 100%;
+  padding: 10px;
+  border-radius: 8px;
+  background: transparent;
+  border: 1px solid #e5e7eb;
+  color: #020F20;
+  cursor: pointer;
+}
+
+.collapseBtn:hover {
+  background: #f3f4f6;
+}
+
+.collapseGlyph {
+  display: inline-block;
+  width: 12px;
+  height: 12px;
+  border-right: 2px solid #3B82F6;
+  border-bottom: 2px solid #3B82F6;
+  transform: rotate(-45deg);
+}
+
+.collapseLabel {
+  font-size: 13px;
+}
+
+
+
